@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#4d5d6c"/>
+<rect x="44" y="40" width="728" height="936" fill="#000" opacity="0.25"/>
+<rect x="32" y="26" width="736" height="940" fill="#fbf8ee"/>
+<text x="400" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#1d1d1d" text-anchor="middle" font-weight="bold" letter-spacing="2">OMNIBRAIN, INC.</text>
+<text x="400" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1d1d1d" text-anchor="middle">Annual Report to the SEC (Form 10-K)</text>
+<path d="M72 156 H728 M72 163 H728" stroke="#1d1d1d" stroke-width="2"/>
+<text x="72" y="212" font-family="'Courier New', Courier, monospace" font-size="32" fill="#1d1d1d" font-weight="bold">ITEM 1A. RISK FACTORS</text>
+<circle cx="64" cy="279" r="6" fill="#1d1d1d"/>
+<text x="88" y="288" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Our artificial intelligence cannot</text>
+<path d="M156 280 Q250.0 275 344 279" stroke="#c4161c" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<text x="250.0" y="259" font-family="Georgia, serif" font-size="31" fill="#c4161c" text-anchor="middle" font-weight="bold" font-style="italic">SUPER</text>
+<path d="M344 297 l7 -13 l7 13" stroke="#c4161c" stroke-width="3" fill="none"/>
+<text x="88" y="328" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="396" lengthAdjust="spacingAndGlyphs" xml:space="preserve">reliably read a clock.</text>
+<circle cx="64" cy="409" r="6" fill="#1d1d1d"/>
+<text x="88" y="418" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="558" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Our artificial intelligence has</text>
+<path d="M156 410 Q250.0 405 344 409" stroke="#c4161c" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<text x="250.0" y="389" font-family="Georgia, serif" font-size="31" fill="#c4161c" text-anchor="middle" font-weight="bold" font-style="italic">SUPER</text>
+<path d="M344 427 l7 -13 l7 13" stroke="#c4161c" stroke-width="3" fill="none"/>
+<text x="88" y="458" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="630" lengthAdjust="spacingAndGlyphs" xml:space="preserve">cited court cases that don’t exist.</text>
+<circle cx="64" cy="539" r="6" fill="#1d1d1d"/>
+<text x="88" y="548" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Our artificial intelligence, asked</text>
+<path d="M156 540 Q250.0 535 344 539" stroke="#c4161c" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<text x="250.0" y="519" font-family="Georgia, serif" font-size="31" fill="#c4161c" text-anchor="middle" font-weight="bold" font-style="italic">SUPER</text>
+<path d="M344 557 l7 -13 l7 13" stroke="#c4161c" stroke-width="3" fill="none"/>
+<text x="88" y="588" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="576" lengthAdjust="spacingAndGlyphs" xml:space="preserve">to buy one turkey, bought forty.</text>
+<circle cx="64" cy="669" r="6" fill="#1d1d1d"/>
+<text x="88" y="678" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="630" lengthAdjust="spacingAndGlyphs" xml:space="preserve">We cannot assure investors that our</text>
+<text x="88" y="748" font-family="'Courier New', Courier, monospace" font-size="30" fill="#1d1d1d" textLength="612" lengthAdjust="spacingAndGlyphs" xml:space="preserve">artificial intelligence is either.</text>
+<path d="M84 740 Q178.0 735 272 739" stroke="#c4161c" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<text x="178.0" y="719" font-family="Georgia, serif" font-size="31" fill="#c4161c" text-anchor="middle" font-weight="bold" font-style="italic">SUPER</text>
+<path d="M272 757 l7 -13 l7 13" stroke="#c4161c" stroke-width="3" fill="none"/>
+<g transform="rotate(-3 460 862)">
+<rect x="190" y="794" width="540" height="136" rx="6" fill="#fff3a8" stroke="#d9c55a" stroke-width="2"/>
+<text x="460" y="854" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#c4161c" text-anchor="middle" font-style="italic" font-weight="bold">Much more accurate!</text>
+<text x="460" y="906" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#c4161c" text-anchor="middle" font-style="italic">— SEC staff</text>
+</g>
+<g transform="translate(52 920) rotate(-38)"><path d="M0 0 L30 -11 V11 Z" fill="#e8d3a8"/><path d="M0 0 L10 -4 V4 Z" fill="#c4161c"/><rect x="30" y="-11" width="120" height="22" fill="#c4161c"/><rect x="150" y="-11" width="22" height="22" rx="4" fill="#7d0e12"/></g>
+<text x="740" y="955" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#6b675c" text-anchor="end">A fictional filing</text>
+</svg>
