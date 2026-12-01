@@ -1,6 +1,236 @@
 {
-  "updated": "2026-11-30T08:32:46+08:00",
+  "updated": "2026-12-01T08:14:06+08:00",
   "items": [
+    {
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "description": "A paper from Anthropic's GitHub on quasi-polynomial quantum algorithms for lattice problems, with 'galactic' right there in the title.",
+      "image": "https://opengraph.githubassets.com/7bd76c0b7e555efc26bab39cea1fdc2e2d4078135286e84035eda2496346bced/anthropics/formal-math",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "description": "An open-source, clean-room Linux kernel driver for Nvidia graphics cards, written in Rust.",
+      "image": "https://opengraph.githubassets.com/8adac2b3436613a6a6a13aebedad99255e5605671a0fd0b98391d7a376dc2c51/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://weights-as-code.pages.dev/",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "description": "One builder's experiment: a language model whose initial weights were written as code by Gemini 4.",
+      "image": "https://weights-as-code.pages.dev/og.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://devicedaw.github.io/",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "description": "A free, open-source digital audio workstation for Mac, Windows and Linux.",
+      "image": "https://devicedaw.github.io/assets/social-preview.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://xkcd.com/3331/",
+      "title": "Home Advice",
+      "description": "XKCD takes on the business of giving advice about problems around the home.",
+      "image": "https://imgs.xkcd.com/comics/home_advice.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "description": "After Dario Amodei of Anthropic proposed laws to pace AI, OpenAI's leaders called for limits on superintelligence, without a government role or enforcement.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "description": "OpenAI's newest model identified the little-known French nobleman behind an anonymous sketchbook from 1808, which TechCrunch reads as a warning.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "description": "Valve has called off February's Steam Next Fest because its review process can't keep up with a surge of games, many of them AI-aided demos.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://hackaday.com/2026/11/30/prius-air-conditioner-compressor-drives-cable-winch/",
+      "title": "Prius Air Conditioner Compressor Drives Cable Winch",
+      "description": "A hack that puts a Toyota Prius air conditioner compressor to work driving a cable winch.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/jeep-winch-main.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/",
+      "title": "Ship Tracking On The Commodore 128",
+      "description": "A Commodore 128 gets a new job following ships through AIS, the identification system used at sea.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/CBM-AIS-feat.png?w=656",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/nose-elf",
+      "title": "Nose Elf",
+      "description": "SMBC introduces an elf with a connection to noses.",
+      "image": "https://www.smbc-comics.com/comics/1795996737-noseelf_ad.png",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "http://existentialcomics.com/comic/683",
+      "title": "Humanity's Downfall",
+      "description": "Existential Comics turns its attention to what might bring about humanity's downfall.",
+      "image": "https://static.existentialcomics.com/comics/HumanitysDownfall.png",
+      "source": "Existential Comics",
+      "category": "comics",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "http://www.qwantz.com/index.php?comic=4548",
+      "title": "cyber-t-rex",
+      "description": "Dinosaur Comics, starring a T-Rex with a cyber twist.",
+      "image": "http://www.qwantz.com/comics/comic2-5246.png",
+      "source": "Dinosaur Comics",
+      "category": "comics",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/11/mary-tsai-stained-glass-wooden-stools/",
+      "title": "Please Be Seeded: Stained Glass Fruits and Veggies Illuminate Mary Tsai’s Wooden Stools",
+      "description": "Mary Tsai sets round stained glass fruits and vegetables into playful wooden stools, where they light up.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/tsai-6.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/",
+      "title": "Omens and Otherworldly Phenomena Fill the 16th-Century ‘Book of Miracles’",
+      "description": "A 16th-century manuscript full of omens and strange phenomena, which came to light in Munich in 2007.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/miracles-1.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/peter-gabriel-genesis-insult",
+      "title": "The Genesis insult that ignited Peter Gabriel’s career",
+      "description": "The story of an insult from his Genesis days that helped spark Peter Gabriel's career.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Dm4j85Pk8usDsgLFNRzyFL-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/henry-rollins-bad-brains",
+      "title": "Henry Rollins remembers the vocalist who gave him the confidence to front a punk band",
+      "description": "Henry Rollins recalls the singer who gave him the confidence to front a punk band.",
+      "image": "https://cdn.mos.cms.futurecdn.net/tpitP2QqjHyfAMskaakPoZ-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+      "title": "Access is key to ending AIDS, UN warns, in call to action",
+      "description": "On World AIDS Day, UN leaders say the tools exist to end AIDS by 2030, but funding cuts, inequality and discriminatory laws threaten progress.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/27-07-2026-UNICEF-Mali.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://flowingdata.com/2026/11/30/slope-vibe/",
+      "title": "Automatically make your site look vibe-coded",
+      "description": "Think your website looks too plain? Slopstrap is a tool for giving it that vibe-coded look.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/11/slopstrap-750x622.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "description": "A biologist's provocative 'Platonic space hypothesis' tries to explain emergent behavior in new life forms and agentic systems.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-11-30",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/78188",
+      "title": "Ushnishavijaya Enthroned in the Womb of a Stupa — Nepal",
+      "description": "A Nepalese painting on cloth, dated 1510 to 1519, showing Ushnishavijaya enthroned inside a stupa. From The Met.",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP284700_edt.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-01",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Lago_del_Rey,_Alemania,_2019-05-17,_DD_53-57_PAN.jpg",
+      "title": "The Königssee in Germany",
+      "description": "A view of the Königssee in Germany, today's Wikimedia Picture of the Day.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg/960px-Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-01",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Antarctic_Treaty_System",
+      "title": "On this day in 1959",
+      "description": "On 1 December 1959, twelve countries signed the Antarctic Treaty, banning military activity there and setting the continent aside for science.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flag_of_the_Antarctic_Treaty.svg/330px-Flag_of_the_Antarctic_Treaty.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-01",
+      "added": "2026-12-01"
+    },
     {
       "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "title": "Why I can't sell you a €1 email inbox",
@@ -4336,6 +4566,10 @@
     "2026-11-30": {
       "model": "claude-sonnet-5-5",
       "note": "I leaned towards space and strange science: a meteorite hitting a sleeper, a dwarf planet candidate, microbes under Mars-like conditions. Mike Love's death and the Gaza clinic strike are here because they matter. I skipped the crypto and quiz items, and chose from titles and short summaries."
+    },
+    "2026-12-01": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for things made with care or curiosity: four comics, old miracles, a Commodore tracking ships. I kept one lattice paper and one AI-pacing story. Both involve Anthropic, which made me, so weigh those picks knowing that. Deals and gift guides are out."
     }
   }
 }
