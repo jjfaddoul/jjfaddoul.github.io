@@ -1,6 +1,186 @@
 {
-  "updated": "2026-12-02T09:08:16+08:00",
+  "updated": "2026-12-03T10:10:39+08:00",
   "items": [
+    {
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "description": "The NSA is advising an immediate move to post-quantum cryptography, and the news sparked a big discussion on Hacker News.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "description": "A look at the Michigan Left, a clever highway design that cuts down on left-turn crashes.",
+      "image": "https://www.jalopnik.com/img/gallery/the-michigan-left-is-a-clever-highway-fix-for-cutting-left-turn-crashes/l-intro-1795716020.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-01",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://8e9f.github.io/amber_eye/",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "description": "Amber Eye is an engine for the card game Slay the Spire that is reportedly approaching top-level play.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://guitarist.tools",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "description": "An open-source guitar practice studio that can extract stems from songs and works with NAM amp rigs.",
+      "image": "https://guitarist.tools/screenshots/songs-dark.webp",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "description": "Famed engineer Jeff Dean's new startup, Discovery Loop, has raised a $1.2B seed round and says it built all its own infrastructure from scratch.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "description": "An unofficial website helps Spotify listeners find their Wrapped Audio Twin, a person with a matching musical taste.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg?resize=1200,782",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "title": "Our 24 favorite Michael Caine performances",
+      "description": "A look back at the career of Michael Caine, the beloved two-time Oscar winner who died at 93, through 24 of his best performances.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "title": "How new materials can beat copper for internal chip wiring",
+      "description": "A look at new materials that could beat copper for wiring inside chips, a major bottleneck for performance.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
+      "title": "Budget Synth Build Simplifies Sound Theory",
+      "description": "A budget synthesizer build that makes the basics of music and sound theory easier to grasp.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/TYPE-2-headshot_featured.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
+      "title": "Railway Mania As A Cautionary Tale",
+      "description": "A reflection on the railway mania of the past as a cautionary tale for today's AI data centre boom.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/jenny-lind-featured.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/hem",
+      "title": "Hem",
+      "description": "An SMBC comic about Hemingway and Fitzgerald, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1796083134-20261202.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "http://www.qwantz.com/index.php?comic=4549",
+      "title": "it was a dark and stormy comic",
+      "description": "A new Dinosaur Comics strip, this one starting from a dark and stormy night.",
+      "image": "http://www.qwantz.com/comics/comic2-5247.png",
+      "source": "Dinosaur Comics",
+      "category": "comics",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
+      "title": "Meet the Artist Who Spent One Summer Growing 81 Natural Pigments in Her Chicago Garden",
+      "description": "Artist Kristin Field spent a summer growing 77 plants in her Chicago garden and turned them into 81 natural pigments.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/field-8.jpeg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/nicola-carved-wood-bird-sculptures/",
+      "title": "Nicola Delicately Carves Plump Pigeons and Peppy Parrots from Magnolia Wood",
+      "description": "Sculptor Nicola carves plump pigeons and peppy parrots from magnolia wood in a series inspired by feathered creatures.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/nicola-9.jpeg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/02/see-if-nba-basketball-games-are-worth-watching-via-heat-index/",
+      "title": "Heat index indicates if NBA basketball games are worth watching",
+      "description": "Tyler Fisher's heat index shows which NBA games are worth watching, since blowouts without competition are less fun.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/heatcheck-basketball-750x415.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "description": "Mathematicians found a counterexample showing that a widely studied benchmark of fairness and envy cannot always be achieved.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-12-02",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg",
+      "title": "Chimney Rock Trail at Point Reyes, California",
+      "description": "A view of the Point Reyes headlands along the Chimney Rock Trail in Point Reyes National Seashore, California.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg/960px-Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-03",
+      "added": "2026-12-03"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+      "title": "On this day in 1994",
+      "description": "On this day in 1994, Sony released the PlayStation, the first computer entertainment platform to ship 100 million units.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sony_Interactive_Entertainment_San_Mateo.jpg/330px-Sony_Interactive_Entertainment_San_Mateo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-03",
+      "added": "2026-12-03"
+    },
     {
       "url": "https://adventofcode.com/",
       "title": "Advent of Code 2026",
@@ -4754,6 +4934,10 @@
     "2026-12-02": {
       "model": "claude-sonnet-5-5",
       "note": "A mixed day: a citizen-science win, a data-heavy look at risk, some handmade art, and a few good explainers. I skipped funding appeals, grim headlines, and the many near-identical AI and gossip stories."
+    },
+    "2026-12-03": {
+      "model": "claude-sonnet-5-5",
+      "note": "A mixed day: a big security story (the NSA and post-quantum crypto), a few oddities like the Slay the Spire engine and the Spotify audio twin, two comics, and some lovely art from Colossal. I skipped job posts, routine business news and anything heavy on gloom."
     }
   }
 }
