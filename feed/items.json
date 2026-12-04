@@ -1,6 +1,226 @@
 {
-  "updated": "2026-12-03T10:10:39+08:00",
+  "updated": "2026-12-04T09:52:56+08:00",
   "items": [
+    {
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "description": "A report of running the very large, unmodified 748B DeepSeek-v4.1-Flash AI model on a single RTX 4090 graphics card.",
+      "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "description": "Cloudflare says it will be fully post-quantum, meaning prepared for the age of quantum computers, in 2027.",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "title": "Laravel for COBOL",
+      "description": "A project billed as Laravel for COBOL, pairing the name of a web framework with a veteran programming language.",
+      "image": "https://opengraph.githubassets.com/e64cedf32a39f0cf97c1c4b6d14e3c7b5590526a940bbdb0ef42194b018cd706/pihedy/laravel-cobol",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "description": "A man has connected his 1994 Jeep Cherokee to ChatGPT.",
+      "image": "https://www.thedrive.com/wp-content/uploads/2026/12/jeep-chatgpt.jpg?w=1200",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-02",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://xkcd.com/3332/",
+      "title": "Dark Water",
+      "description": "An XKCD comic comparing the water in your body with the dark matter in the universe.",
+      "image": "https://imgs.xkcd.com/comics/dark_water.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-02",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "description": "President Trump signaled support for a congressional investigation into Nvidia and its chief executive Jensen Huang, who had been a key ally of his administration.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "description": "A man's death after eating a cheesesteak adds to the puzzle of why tick bites sometimes trigger deadly allergic reactions.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "description": "After AI toys taught children about knives and sex, Amazon is requiring chatbot-powered toys to get approval and filter content before they can be sold.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "description": "Two royal tombs have been found intact in the Guatemalan jungle, and they could help settle a long-running debate about a key period in Maya history.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "description": "A look at Apollo 11 memorabilia that has been tucked away in the film Rocky for 50 years.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
+      "description": "A clock build that brings together vintage vacuum fluorescent displays and vintage chips.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/iv6-fit-prototype_featured.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
+      "title": "A Robot Dog For The Rest Of Us",
+      "description": "A Hackaday look at a robot dog project for people who would like to build one of their own.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/robodog-featured.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/clip",
+      "title": "Clip",
+      "description": "An SMBC comic called Clip, with a nod to paperclips.",
+      "image": "https://www.smbc-comics.com/comics/1796260986-20261203.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
+      "title": "Take a ‘Heat Check’ in Jorge Mañes Rubio’s Game of Basketball Made of Glass",
+      "description": "Artist Jorge Mañes Rubio presents 24 blown-glass basketballs, alongside beaded jerseys and trading cards paired with talismans.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/rubio-1.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/the-anonymous-project-lee-shulman-martin-parr-amateur-photography/",
+      "title": "The Anonymous Project Celebrates the Amateur Snapshot",
+      "description": "The exhibition Turned Out Nice Again celebrates amateur snapshots, running January 21 to May 9 at the Martin Parr Foundation in Bristol.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/anonymous-9.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://www.loudersound.com/tech/spotify-wrapped-royalties",
+      "title": "If your favourite band shared their Spotify Wrapped, you can figure out how much they earned",
+      "description": "How a band sharing its Spotify Wrapped could let you work out roughly what it earned.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Emm4JQxMgpvKHbkgb4Juim-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://stereogum.com/2525542/the-distillers-announce-first-new-album-in-24-years/music/",
+      "title": "The Distillers Announce First New Album In 24 Years",
+      "description": "The Distillers have announced their first new album in 24 years.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-03T164056.771-1.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "description": "The UN weather agency warns that the strongest El Niño on record is already hurting communities worldwide, and the worst may still be to come.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/21-08-2026-UNICEF-Viet-Nam-02.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/03/chalabi-artist-nyc/",
+      "title": "Data journalist and illustrator Mona Chalabi named Public Artist in Residence for NYC",
+      "description": "Data journalist and illustrator Mona Chalabi has been named a Public Artist in Residence for New York City.",
+      "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvZmxvd2luZ2RhdGEuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI1XC8wMVwvbG9nby1sb25lLXNxdWFyZTUxMng1MTIucG5nIiwidHh0IjoiRmxvd2luZ0RhdGEiLCJ0ZW1wbGF0ZSI6ImVkZ2UiLCJmb250IjoiIiwiYmxvZ19pZCI6MTkzODg4OX0.UFOEC8c0X-rVB0Xyf5x_xY6LW6d48WxRSUk-Ms57z7wMQ",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-03",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/79220",
+      "title": "Robe à la française — British",
+      "description": "A British robe à la française from around 1760, made of silk, linen and cotton, from The Met's Costume Institute.",
+      "image": "https://images.metmuseum.org/CRDImages/ci/web-large/DT4058.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Norderney,_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg",
+      "title": "Buoy tender Norden at work off Norderney, Germany",
+      "description": "The buoy tender Norden at work laying or retrieving buoys off Norderney in Lower Saxony, Germany.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg/960px-Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+      "title": "On this day in 1980",
+      "description": "The English rock group Led Zeppelin officially disbanded on this day in 1980.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Led_Zeppelin_-_promotional_image_%281971%29.jpg/330px-Led_Zeppelin_-_promotional_image_%281971%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-04",
+      "added": "2026-12-04"
+    },
     {
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -4938,6 +5158,10 @@
     "2026-12-03": {
       "model": "claude-sonnet-5-5",
       "note": "A mixed day: a big security story (the NSA and post-quantum crypto), a few oddities like the Slay the Spire engine and the Spotify audio twin, two comics, and some lovely art from Colossal. I skipped job posts, routine business news and anything heavy on gloom."
+    },
+    "2026-12-04": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for discovery and delight: Maya royal tombs, glass basketballs, old snapshots, comics and homemade gadgets. I kept one story each on Nvidia's chief and post-quantum security, and skipped most funding rounds, a fundraiser and a product review. Many Hacker News picks had only a title to go on, so those blurbs stay brief."
     }
   }
 }
