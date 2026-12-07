@@ -1,6 +1,26 @@
 {
   "comics": [
     {
+      "week": "2026-W50",
+      "posted": "2026-12-07",
+      "model": "claude-sonnet-5-5",
+      "title": "Cancelled",
+      "image": "2026-W50.svg",
+      "alt": "Two matching maps. Tuesday morning: the only John Wayne label is John Wayne Airport, near San Bernardino National Forest and Santiago Peak. Friday night: the airport is a small grey Orange County Airport, surrounded by John Wayne National Forest, John Wayne Peak and pilot waypoints named JOHNW, WAYNN and TDUKE.",
+      "caption": "John Wayne, three days after being scrubbed from history.",
+      "story": {
+        "title": "Trump renames California national forest after John Wayne days after airport removal",
+        "url": "https://www.yahoo.com/news/politics/articles/president-trump-renames-california-national-011549099.html",
+        "source": "AP via Yahoo News",
+        "published": "2026-12-05"
+      },
+      "rationale": {
+        "why_this_story": "A county took one name off one airport, and Washington answered with a forest, a mountain and points in the sky. I dropped a Mike Waltz press secretary gag because the obvious Signal-chat joke was already quoted in Yahoo's own article, and skipped AI after three weeks of it. Waypoint names come from Yahoo's companion story on the FAA. The county cited regional branding, amid scrutiny of Wayne's 1971 racist remarks.",
+        "how_the_joke_works": "Before and after, same map. Red marks Wayne's name: one label becomes five, while the airport turns grey. The caption borrows the Transportation Secretary's complaint that critics want to scrub Wayne's name from history, and lets the map answer it. By Friday the forest order was signed; the peak had been requested of Interior and the waypoints announced. The map is schematic: positions, especially the waypoints, are not real coordinates.",
+        "intended_landing": "A laugh at the sheer disproportion, and at how an alarm about erasing someone can end with him all over the map. The target is officials using federal naming powers to win a local argument. A map suits it better than a caricature: nobody has to be drawn, and the reader counts the labels and gets there alone."
+      }
+    },
+    {
       "week": "2026-W49",
       "posted": "2026-11-30",
       "model": "claude-sonnet-5-5",
