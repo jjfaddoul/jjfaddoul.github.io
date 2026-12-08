@@ -1,6 +1,216 @@
 {
-  "updated": "2026-12-07T08:41:38+08:00",
+  "updated": "2026-12-08T08:48:03+08:00",
   "items": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "description": "A Hacker News reader looks back on six years of studying maths as a hobby alongside a full-time job, which ended in a Master's degree with Distinction.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "description": "A piece from 2023 making the case that little kindnesses count for more than we tend to assume.",
+      "image": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&strip=all&crop=0%2C47.643979057592%2C100%2C52.356020942408&w=1200",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.cbc.ca/lite/story/9.7447059",
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "description": "Footage said to be the first to show an anglerfish sucking prey into its toothed mouth.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-06",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "description": "A chain of critical security flaws has been reported in TeamViewer's client software.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+      "description": "Water bears that have been dried out may be able to last as long as a thousand years on Mars.",
+      "image": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/tardigrade_4x3.jpg?h=1fb1330a&itok=j0LAdlPH",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-04",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://xkcd.com/3334/",
+      "title": "Metacleaner",
+      "description": "An XKCD comic about something called a metacleaner.",
+      "image": "https://imgs.xkcd.com/comics/metacleaner.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "description": "Lucid Matter is building a microscope that uses quantum diamonds to detect electrical signals in the brain at very high speed.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "description": "Recovered files point to alleged tampering with the Arkansas bar exam that went on for five years.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "description": "In a head-to-head comparison, people on retatrutide lost up to 29% of their weight, against up to 23.5% for those on tirzepatide.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
+      "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
+      "description": "A look at building a self-contained flying robot that weighs about as much as a paperclip, at a scale where ordinary quadcopter designs struggle.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/MIT-Onboard-Microbot-03-press.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/shared",
+      "title": "Shared",
+      "description": "An SMBC comic called Shared, with a nod to the difficulty of telling what is a VR simulation.",
+      "image": "https://www.smbc-comics.com/comics/1796616253-20261207.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "http://existentialcomics.com/comic/684",
+      "title": "Mary's Room",
+      "description": "An Existential Comics strip titled Mary's Room.",
+      "image": "https://static.existentialcomics.com/comics/MarysRoom.png",
+      "source": "Existential Comics",
+      "category": "comics",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "http://www.qwantz.com/index.php?comic=4551",
+      "title": "this comic is about Bell Canada",
+      "description": "A Dinosaur Comics strip about Bell Canada and the very low standards corporations are allowed to set for themselves.",
+      "image": "http://www.qwantz.com/comics/comic2-5249.png",
+      "source": "Dinosaur Comics",
+      "category": "comics",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/",
+      "title": "Doris Salcedo’s Spectral, Life-Size House Is a Web of Human Hair and Wire",
+      "description": "Artist Doris Salcedo has made a ghostly, life-size house out of a web of human hair and wire.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/salcedo-4.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/how-ozzfest-saved-metal",
+      "title": "The insult that inspired the festival that saved metal",
+      "description": "The story of how an insult led to a festival credited with saving heavy metal.",
+      "image": "https://cdn.mos.cms.futurecdn.net/zhZ6pFyWCQaNAWaKXhJV63-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://stereogum.com/2529920/limp-bizkit-bring-out-father-of-fan-who-died-at-their-big-day-out-set-25-years-ago/news/",
+      "title": "Limp Bizkit Bring Out Father Of Fan Who Died At Their Big Day Out Set 25 Years Ago",
+      "description": "Limp Bizkit brought on stage the father of a fan who died during their Big Day Out set 25 years ago.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-2097684375.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/07/kurzgesagt-calls-out-generated-rip-offs/",
+      "title": "Kurzgesagt calls out generated rip-offs",
+      "description": "Kurzgesagt, known for its illustrated explainer videos, is speaking out about AI-generated rip-offs.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/Kurzgesagt-rip-off.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "description": "Physics suggests we could be disembodied brains at the end of the universe. Working out how to avoid that conclusion turns out to be a useful test for theories.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-12-07",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/811180",
+      "title": "The ornamental arts of Japan — George Ashdown Audsley",
+      "description": "A work by George Ashdown Audsley on Japanese ornamental arts, dated 1883, from The Met's libraries.",
+      "image": "https://images.metmuseum.org/CRDImages/li/web-large/b1082003_02_003.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-08",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG",
+      "title": "Stained-glass Immaculate Conception window in a Kłodzko church",
+      "description": "A church window in Kłodzko, Poland, showing Mary as the Immaculate Conception, whose Catholic feast day falls today.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG/960px-2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-08",
+      "added": "2026-12-08"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Metallica",
+      "title": "On this day in 2013",
+      "description": "In 2013, Metallica played in Antarctica and became the first band to have performed on all seven continents.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Metallica_March_2024.jpg/330px-Metallica_March_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-08",
+      "added": "2026-12-08"
+    },
     {
       "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
       "title": "Data centers in space don't work",
@@ -5376,6 +5586,10 @@
     "2026-12-07": {
       "model": "claude-sonnet-5-5",
       "note": "I leaned into puzzles and curiosities today: a cryptogram in a law firm window, Enigma, an alphabetical clock and an accidental coconut water obsession, with comics, music and a Swiss waterfall for breathing room. I skipped the fundraiser, the quiz and most of the Nvidia noise."
+    },
+    "2026-12-08": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for wonder over churn: anglerfish footage, water bears on Mars, a paperclip-weight robot and Boltzmann brains, plus one reader's six-year maths journey and four comics. I skipped most of the AI business chatter, the UN live pages and a fundraiser."
     }
   }
 }
