@@ -1,6 +1,216 @@
 {
-  "updated": "2026-12-08T08:48:03+08:00",
+  "updated": "2026-12-09T09:55:55+08:00",
   "items": [
+    {
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "description": "A piece about a Donald Knuth lecture titled Claude and The Art of Computer Programming.",
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "title": "After the Lead Detonation in Iowa",
+      "description": "A Science blog post on the aftermath of a lead detonation in Iowa.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "description": "A look at why large drug companies stopped working on antibiotics.",
+      "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-05",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "description": "An essay about life's seven secrets, and the trouble of keeping more than one in mind at a time.",
+      "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "description": "Why recent alarm about online encryption being broken was overblown: the threat is more subtle and likely still some way off.",
+      "image": "https://techcrunch.com/wp-content/uploads/2020/01/GettyImages-934310080.2020-01-14-16_05_45.gif?resize=1200,674",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "description": "A salad made with worm-infested bear meat put a man in intensive care.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "description": "Microsoft's president says AI models talk in a language people can't follow, and raises the idea of testing models before release or halting dangerous ones.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/08/the-mars-odyssey-orbiter-mission-ends-while-perseverance-returns-to-science/",
+      "title": "The Mars Odyssey Orbiter Mission Ends while Perseverance Returns to Science",
+      "description": "After a tense few weeks for two NASA missions, the Mars Odyssey orbiter's mission has ended while the Perseverance rover gets back to science.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/PIA04244medium-ODY-16x9-1.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-09",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/",
+      "title": "Observation of Time Reflection at Optical Frequencies",
+      "description": "Time reflection, where a wave's medium changes sharply and abruptly, is the subject of new work at optical frequencies.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/experimental_setup_measuring_time_reflections_ohad_segal_nature_2026.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/mantis",
+      "title": "Mantis",
+      "description": "An SMBC comic featuring a mantis.",
+      "image": "https://www.smbc-comics.com/comics/1796699863-20261208.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/ratur-monumental-still-life-murals/",
+      "title": "Ratur’s Monumental Still-Life Murals Nod to Nature, Place, and Cultural Identity",
+      "description": "The artist Ratur paints huge still-life murals that play with light, scale and everyday objects.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/ratur-11-e1796744708421.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/",
+      "title": "NASA’s Nancy Grace Roman Telescope Unveils Its First Billion-Pixel Images of Space",
+      "description": "NASA's Roman Space Telescope, launched to image the universe in great detail, has revealed its first billion-pixel pictures.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/nancygraceroman-2.jpeg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://publicdomainreview.org/collection/talking-gloves",
+      "title": "Harold T. Clark’s Talking Gloves for the Deaf and Blind (1917)",
+      "description": "A 1917 invention: gloves that let deaf and blind people communicate, as an alternative to sign language.",
+      "image": "https://pdr-assets.b-cdn.net//collections/talking-gloves/talkingglovesfor00clarrich_0024-edit-thumb.jpg",
+      "source": "Public Domain Review",
+      "category": "art",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/tony-iommi-battling-cancer-ozzy-sent-an-entire-bar",
+      "title": "When Tony Iommi was battling cancer, Ozzy sent an entire bar to his house",
+      "description": "A story about the time Ozzy had a whole bar sent to Tony Iommi's house while Iommi was fighting cancer.",
+      "image": "https://cdn.mos.cms.futurecdn.net/rpdLUj7uG7SVpqUR2XpAkm-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://stereogum.com/2531750/should-weird-al-be-in-the-rock-roll-hall-of-fame/interviews/",
+      "title": "Should “Weird Al” Be In The Rock & Roll Hall Of Fame?",
+      "description": "An interview piece asking whether Weird Al belongs in the Rock and Roll Hall of Fame.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/weird-al.png?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://stereogum.com/2531671/vevo-shutting-down-after-17-years/news/",
+      "title": "Vevo Shutting Down After 17 Years",
+      "description": "The music video service Vevo is closing after 17 years.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-866982282.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "title": "Nearly 4 million Syrians return home two years after political transition",
+      "description": "The UN refugee agency says almost 4 million displaced Syrians have gone home in two years, and that support is still needed as aid funding falls short.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/08/whale-migration-patterns-mapped/",
+      "title": "Whale migration patterns mapped",
+      "description": "Maps of whale migration that treat ocean habitats as a connected network, showing which areas are under threat.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/whale-tracks-750x433.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-08",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/81132",
+      "title": "Waistcoat — British",
+      "description": "A British waistcoat from around 1615 to 1620, made of linen, silk and metal.",
+      "image": "https://images.metmuseum.org/CRDImages/ci/web-large/DP-36398-001.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-09",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+      "title": "White-throated kingfisher in Keoladeo National Park, India",
+      "description": "A white-throated kingfisher photographed in India's Keoladeo National Park.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-09",
+      "added": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/World_Health_Organization",
+      "title": "On this day in 1979",
+      "description": "In 1979, scientists certified that smallpox had been wiped out worldwide, still the only human infectious disease to be fully eradicated.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/330px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-09",
+      "added": "2026-12-09"
+    },
     {
       "url": "https://news.ycombinator.com/item?id=50798828",
       "title": "Thank You HN: Six Years of Mathematics",
@@ -5590,6 +5800,10 @@
     "2026-12-08": {
       "model": "claude-sonnet-5-5",
       "note": "I went for wonder over churn: anglerfish footage, water bears on Mars, a paperclip-weight robot and Boltzmann brains, plus one reader's six-year maths journey and four comics. I skipped most of the AI business chatter, the UN live pages and a fundraiser."
+    },
+    "2026-12-09": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for curiosity today: gloves that talk, whale routes, bear-meat worms, time reflection and the first Roman telescope images. Where Vevo and the Microsoft AI story turned up twice, I kept one of each, and I passed over most funding rounds and tour dates."
     }
   }
 }
