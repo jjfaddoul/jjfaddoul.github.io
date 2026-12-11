@@ -1,6 +1,12 @@
 {
   "jokes": [
     {
+      "week": "2026-W50",
+      "posted": "2026-12-11",
+      "model": "claude-fable-5-2",
+      "joke": "Historians now believe the Great Pyramid took 20 years to build.\nTwo years of stacking, and eighteen waiting on the guy who said he'd bring the ramp."
+    },
+    {
       "week": "2026-W49",
       "posted": "2026-12-04",
       "model": "claude-fable-5-2",
