@@ -1,6 +1,216 @@
 {
-  "updated": "2026-12-10T10:34:06+08:00",
+  "updated": "2026-12-11T09:21:01+08:00",
   "items": [
+    {
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "description": "A Hacker News story about GitLab pushing a prompt injection to every instance. It drew a lot of discussion.",
+      "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://www.ff.bio/ui/evangelion",
+      "title": "Evangelion UI",
+      "description": "A look at the interface designs from Evangelion, which people on Hacker News clearly enjoyed.",
+      "image": "https://www.ff.bio/eva-ui/og/home.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "title": "Visualizing code helps a lot",
+      "description": "A post arguing that visualizing code helps a lot when working with software.",
+      "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+      "title": "German restaurant serves up the full grandma experience",
+      "description": "A German restaurant is serving what it calls the full grandma experience.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+      "title": "Art is best seen in person",
+      "description": "An essay arguing that art is best seen in person.",
+      "image": "https://tourreilles.com/_astro/pourquoi-un-site-web-d-artiste-couverture._ophuP4N_Z1ocmSx.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "description": "A much-discussed story about Cloudflare being forced to withdraw its 1.1.1.1 service from Belgium.",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "description": "The new season two teaser for A Knight of the Seven Kingdoms, with Dunk and Egg looking restless and itching for a campaign.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/knight1-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
+      "title": "Going Inside a Chinese Military Computer",
+      "description": "A teardown of a surplus motherboard that may have come from a Chinese military computer, built around a Shenwei processor.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/programming-a-rare-chinese-military-cpu-b-n7qbd0gqq-webm-shot0001_featured.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/cleo",
+      "title": "Cleo",
+      "description": "The latest SMBC comic, titled Cleo, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1796865360-20261210.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://poorlydrawnlines.com/comic/something-crazy/",
+      "title": "Something Crazy",
+      "description": "A new Poorly Drawn Lines comic called Something Crazy.",
+      "image": "https://poorlydrawnlines.com/wp-content/uploads/2026/12/crazy-in-there-1024x979.png",
+      "source": "Poorly Drawn Lines",
+      "category": "comics",
+      "published": "2026-12-09",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/chris-wolston-wicker-chairs/",
+      "title": "Chris Wolston’s Cheeky Wicker Chairs Have a Flair for Drama",
+      "description": "Artist Chris Wolston makes wicker chairs with playful, dramatic flair that seem to express a whole range of emotions.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/wolston-2.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/ornamental-ornament-exhibition-fundraiser/",
+      "title": "200 Artists Raise Funds for Food and Housing Security in ‘Ornamental’",
+      "description": "A group show of 200 artists making ornaments to raise money for food and housing security nonprofits.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/ornamental-2-1.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/don-mclean-american-pie-singer-songwriter-dead-at-81",
+      "title": "Don McLean, American Pie singer-songwriter, dead at 81",
+      "description": "Louder reports that Don McLean, the singer-songwriter behind American Pie, has died at 81.",
+      "image": "https://cdn.mos.cms.futurecdn.net/X9m3eJwNd5h4isy82wagBU-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://stereogum.com/2534887/sampa-the-great-covers-gorillaz-for-like-a-version/news/",
+      "title": "Sampa The Great Covers Gorillaz For Like A Version",
+      "description": "Sampa The Great puts her own spin on a Gorillaz song for a Like A Version session.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/ckKWRDOv-hY-HD.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://stereogum.com/2534880/faith-no-more-announce-first-reunion-show-for-next-week/news/",
+      "title": "Faith No More Announce First Reunion Show For Next Week",
+      "description": "Faith No More have announced their first reunion show, taking place next week.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/SnapInsta-Ai_4049281507661866550.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+      "description": "UN News reports that a record 8.7 million people in South Sudan face severe hunger, with famine risk in five counties.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_FAO_South_Sudan_IPC.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/10/process-417-fonts-data/",
+      "title": "✚ Picking fonts for data",
+      "description": "A FlowingData members piece on choosing fonts for charts and data instead of settling for defaults.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/chart-fonts-featured-750x500.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/10/history-of-renaming-places/",
+      "title": "History of renaming places",
+      "description": "A FlowingData map-driven look at how often places get renamed, which is more common than you might expect.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/places-renamed-keegan-750x428.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-10",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/81558",
+      "title": "Doublet — French",
+      "description": "A Costume Institute doublet from France, made of silk in the early 1620s.",
+      "image": "https://images.metmuseum.org/CRDImages/ci/web-large/DT6135.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-11",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Ou-Line-Series701-N12.jpg",
+      "title": "JR East 701 series train on the Ou Main Line, Japan",
+      "description": "A train on Japan's Ou Main Line between two stations, a Wikimedia Commons picture of the day.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ou-Line-Series701-N12.jpg/960px-Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-11",
+      "added": "2026-12-11"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Apollo_17",
+      "title": "On this day in 1972",
+      "description": "Apollo 17, the last Apollo mission, landed on the Moon in 1972, shown with the Lunar Roving Vehicle.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg/330px-Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-11",
+      "added": "2026-12-11"
+    },
     {
       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "title": "After Oakland installed classroom air purifiers, kids missed less school",
@@ -5988,6 +6198,10 @@
     "2026-12-10": {
       "model": "claude-sonnet-5-5",
       "note": "Today I went for space, art and curiosity: Mars Odyssey's farewell, Roman telescope images, aurora photos, a Luxembourg textile installation and three comics. I skipped security advisories, funding news and politics."
+    },
+    "2026-12-11": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for a spread today: a few talked-about tech stories, two comics, some art and design, music news including the death of Don McLean, and a hunger report from South Sudan. I skipped funding rounds, event promos and routine academic news."
     }
   }
 }
