@@ -1,6 +1,206 @@
 {
-  "updated": "2026-12-11T09:21:01+08:00",
+  "updated": "2026-12-12T10:34:48+08:00",
   "items": [
+    {
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "title": "Show HN: I built a retro game console for my kids",
+      "description": "A maker built a retro game console for their kids, who \"log in\" and choose games by placing NFC tokens on it. It was also their first real go at 3D printing.",
+      "image": "https://simedw.com/2026/12/10/skiva-retro-console/images/hero-console-zelda.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-10",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "description": "A post about how to detect random number generation in scientific papers when the authors haven't reported it.",
+      "image": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://openface.co/",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "description": "An introduction to OpenFace, which describes itself as a permanent archive for open-source AI models.",
+      "image": "https://openface.co/og-card.png?v=3",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "title": "A kind thing more people should do",
+      "description": "A short blog post suggesting a kind thing that more people ought to do.",
+      "image": "https://bearblog.dev/static/og-image.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+      "title": "France's first electronic instrument library to open in Saint-Denis",
+      "description": "France is set to get its first lending library for electronic instruments, opening in Saint-Denis.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-08",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://xkcd.com/3336/",
+      "title": "Bank Exchange",
+      "description": "An xkcd comic about a bank exchange, with a nod to old video game high scores.",
+      "image": "https://imgs.xkcd.com/comics/bank_exchange.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "description": "Hyprlabs, co-founded by Tim Kentley-Klay, has a shape-shifting delivery robot and says it aims to get rid of delivery fees for customers.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "description": "NASA tried the classic off-and-on-again fix after Voyager 1, now more than a light-day from Earth, stopped communicating.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/",
+      "title": "Mostly Reviving Ancient 22-Seg Bubble Displays",
+      "description": "An effort to bring old 22-segment bubble displays, found at an electronics parts kiosk in Singapore, mostly back to life.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "http://www.qwantz.com/index.php?comic=4553",
+      "title": "Jay, Matt: if you ever want to make Nirvanna The Band The Show The Movie The Novelization, I stand ready.",
+      "description": "A Dinosaur Comics strip about the idea of turning a film into a novelization, and volunteering for the job.",
+      "image": "http://www.qwantz.com/comics/comic2-5251.png",
+      "source": "Dinosaur Comics",
+      "category": "comics",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/",
+      "title": "Christina Keith’s ‘Ancestral Inheritance’ Superimposes Vivid Portraits Atop Astral Maps",
+      "description": "Painter Christina Keith sets vivid, intimate portraits on top of maps of the stars in a series called Ancestral Inheritance.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/keith-9.jpeg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/how-no-doubt-rancid-sublime-spread-the-two-tone-gospel-to-the-world",
+      "title": "How No Doubt, Rancid, Sublime, and a generation of US ska-punks spread the Two Tone gospel to the world",
+      "description": "How No Doubt, Rancid, Sublime and a generation of American ska-punk bands carried the Two Tone sound around the world.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TcCZq4RtkAZPxxrirFy8WY-1920-80.png",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://www.loudersound.com/music/tracks-singles/david-bowie-ashes-to-ashes",
+      "title": "How David Bowie turned \"an epitaph of the 1970s\" into one of his biggest hits",
+      "description": "The story of how David Bowie turned what he called an epitaph of the 1970s into one of his biggest hits.",
+      "image": "https://cdn.mos.cms.futurecdn.net/kRWRwPGmF885it7XtnuzRJ-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "description": "Fighting near a displacement camp in eastern DR Congo is hampering the response to an Ebola outbreak with more than 13,000 confirmed cases.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/21-09-2026-WHO-DR-Congo-ebola-02.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/11/mapping-pollution-from-high-risk-oil-wells/",
+      "title": "Mapping pollution from high-risk oil wells",
+      "description": "Maps estimating pollution from high-risk oil wells, from reporting by ProPublica and the Frontier.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/oklahoma-wells-750x522.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/11/spike-in-faster-marathon-times/",
+      "title": "Spike in faster marathon times",
+      "description": "A look at an analysis by The Athletic of the recent spike in faster marathon times.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/Spike-in-fast-marathon-times-750x494.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "description": "Since the start of December, AI models have settled major open questions in several areas of mathematics, including topology and number theory.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-12-11",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/816189",
+      "title": "”Abiding nowhere, the awakened mind arises” — Musō Soseki",
+      "description": "A 14th-century hanging scroll in ink on paper by Musō Soseki, from The Met's Asian art collection.",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP-17101-002.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-12",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_(KSC-20161212-PH_LAL01_0009).jpg",
+      "title": "Stargazer aircraft carrying a Pegasus rocket over the Atlantic",
+      "description": "The Stargazer aircraft flies off the Florida coast carrying a Pegasus XL rocket with eight satellites of the Cyclone Global Navigation Satellite System.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg/960px-Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-12",
+      "added": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+      "title": "On this day in 1964",
+      "description": "Jomo Kenyatta became the first president of the Republic of Kenya in 1964.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jomo_Kenyatta_%28cropped%29_in_June_15th%2C_1966.jpg/330px-Jomo_Kenyatta_%28cropped%29_in_June_15th%2C_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-12",
+      "added": "2026-12-12"
+    },
     {
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "title": "GitLab pushes a prompt injection to every instance",
@@ -6202,6 +6402,10 @@
     "2026-12-11": {
       "model": "claude-sonnet-5-5",
       "note": "I went for a spread today: a few talked-about tech stories, two comics, some art and design, music news including the death of Don McLean, and a hunger report from South Sudan. I skipped funding rounds, event promos and routine academic news."
+    },
+    "2026-12-12": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for curiosity and making things: a homemade kids' console, portraits on star maps, Voyager's off-and-on-again moment and AI's run at open maths problems, with the Ebola outbreak as the heavy item worth knowing. I skipped the AI model horse race, a job ad and several summaries too thin to do justice to."
     }
   }
 }
