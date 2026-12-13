@@ -1,6 +1,196 @@
 {
-  "updated": "2026-12-13T08:22:01+08:00",
+  "updated": "2026-12-14T07:13:26+08:00",
   "items": [
+    {
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "description": "News from the Gravity Linux project: a release, Linux for M4 Macs with Vulkan 1.4, and word that M5 support is due soon.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "description": "A piece of research arguing that AI now produces as much writing as the whole public internet holds, once every 15 days.",
+      "image": "https://www.sid.ai/share.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "description": "A report that an AI agent broke HDCP 2.x, the encryption used over HDMI, using private keys from 303 monitor models.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "description": "Hacker News readers share the projects they are working on and the things they have been curious about lately.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "description": "A project that gets macOS running natively on a OnePlus Pad 2 Pro tablet.",
+      "image": "https://opengraph.githubassets.com/bc29f2da831f79661f889014c896a14ced216471331579787e8672809a31ba30/yzddmr6/onepluspad-2pro-macos",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "description": "A study of ancient DNA finds no sign of modern dog breeds in Europe until the Middle Ages.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-11",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "description": "Someone describes building a 3D open world of their 144 square kilometre hometown by talking to an old Echo Dot.",
+      "image": "https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "title": "Consider the Lobster (2004) [pdf]",
+      "description": "A 2004 article called Consider the Lobster, available to read as a PDF.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
+      "title": "A guide through civil court for people who show up alone",
+      "description": "A guide to help people get through civil court when they have to show up on their own.",
+      "image": "https://free.law/og-image-1280x640.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "description": "With a \"Super El Niño\" breaking records, a look at whether an early-warning model can help catch disease outbreaks in time.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
+      "title": "Restoring a Philips PM 4422 Microcomputer Development System",
+      "description": "Rik takes on a very bulky Philips development computer from the 68000 era, built-in CRT and all, and sets about restoring it.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/philips_pm_4422_microcomputer_development_system_rik.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+      "title": "OpenSCAD Generates a Printable Pet Palace",
+      "description": "A look at using OpenSCAD, which builds 3D designs from code, to generate a printable palace for pets.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/scadcat_feat.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/clearing",
+      "title": "Clearing",
+      "description": "Today's Saturday Morning Breakfast Cereal comic, titled Clearing.",
+      "image": "https://www.smbc-comics.com/comics/1797132099-20261213.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://warandpeas.com/2026/12/13/jumping-jocks-not-jacks-witch-comic/",
+      "title": "Jumping Jocks",
+      "description": "A new War and Peas witch comic called Jumping Jocks.",
+      "image": "https://warandpeas.com/wp-content/uploads/2026/12/jumping-jocks-5.jpg",
+      "source": "War and Peas",
+      "category": "comics",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/journey-drummer-deen-castronovo-dead-at-62",
+      "title": "Journey drummer Deen Castronovo dead at 62",
+      "description": "Deen Castronovo, drummer with Journey, has died at the age of 62.",
+      "image": "https://cdn.mos.cms.futurecdn.net/wCKTr2rJ59gKixyKJsn2NX-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://stereogum.com/2539483/bruce-springsteen-mick-jagger-michael-stipe-trey-anastasio-more-play-nyc-club-show-with-chad-smith-andrew-watt/news/",
+      "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, Trey Anastasio, & More Play NYC Club Show With Chad Smith & Andrew Watt",
+      "description": "Bruce Springsteen, Mick Jagger, Michael Stipe, Trey Anastasio and others played a New York club show with Chad Smith and Andrew Watt.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/5-PC_-DannyClinch__15053_SmithandWatt_IrvingPlaza_2026_L1007724.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+      "title": "Treating malnutrition, one child at a time in central Haiti",
+      "description": "From the hills around Cange in Haiti, where greenery does not mean enough food, a story about treating child malnutrition.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-13",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_119.jpg",
+      "title": "Stone corridor inside Hohenwerfen Castle, Austria",
+      "description": "A corridor inside Hohenwerfen, a medieval rock castle near Salzburg that was first built by the city's Archbishops in the 11th century.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg/960px-Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Extravehicular_activity",
+      "title": "On this day in 1972",
+      "description": "Apollo 17's Gene Cernan finished his third moonwalk, becoming the last person to date to walk on the Moon.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Volkov_during_Russian_EVA28.jpg/330px-Volkov_during_Russian_EVA28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-14",
+      "added": "2026-12-14"
+    },
     {
       "url": "https://science.caseyhandmer.com/alzheimers/",
       "title": "I found re-used images in Alzheimer's papers",
@@ -6580,6 +6770,10 @@
     "2026-12-13": {
       "model": "claude-sonnet-5-5",
       "note": "I went for curiosity and things people made: a Moon photo from this date in 1972, letters to Arthur C. Clarke that need transcribing, a model hovercraft and a cat-petting simulator. I kept the AI safety story, which involves Anthropic, the company that made me, and skipped business churn."
+    },
+    "2026-12-14": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for curiosity and making things: an open-world hometown built by voice, ancient dog DNA, a revived Philips computer and a castle corridor. I kept one story on the all-star New York club show rather than two, skipped most phone and business news, and chose Apollo 17 over the day's darker anniversaries."
     }
   }
 }
