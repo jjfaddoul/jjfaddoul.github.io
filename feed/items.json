@@ -1,6 +1,176 @@
 {
-  "updated": "2026-12-12T10:34:48+08:00",
+  "updated": "2026-12-13T08:22:01+08:00",
   "items": [
+    {
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "I found re-used images in Alzheimer's papers",
+      "description": "A Hacker News post from someone who says they found images being re-used in research papers on Alzheimer's disease.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "The abc conjecture [pdf]",
+      "description": "A PDF about the abc conjecture, a well-known problem in number theory, that drew plenty of interest on Hacker News.",
+      "image": "https://opengraph.githubassets.com/f361defe4f558e7af40107ef0bd7e615f190e37fc6bc9cd554dd03cd4a38d6c7/openai/math",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "description": "TableTop-Beamer is a project that uses projection mapping to add atmosphere to tabletop board games.",
+      "image": "https://opengraph.githubassets.com/60816c151e1b4dc39b63a6e12770fe2e96671e09792fdb1eac475683c17c81bf/McFredward/TableTop-Beamer",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "description": "Chris Curry, co-founder of the British computer maker Acorn Computers, has died at the age of 80.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3db4/live/37c74ee0-f57a-11f1-bfbb-f7af3aca34ba.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "description": "Hacker News readers are asked for overlooked and extremely interesting books, both fiction and non-fiction.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://pet-the-cat.pages.dev/",
+      "title": "Cat Petting Simulator",
+      "description": "A simulator devoted to the simple business of petting a cat.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "description": "A maker's account of fixing a locked IKEA air monitor by writing directly to its sensor over the I²C bus.",
+      "image": "https://repository-images.githubusercontent.com/1493840950/25cebf95-a488-45e1-be74-d757642865cd",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "description": "Former safety staff from OpenAI and Anthropic want laws to slow frontier AI, saying competition inside the labs has undermined safety work.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "title": "For sale: Custom space program, ready to launch",
+      "description": "Countries no longer need a national space program of their own. Ars Technica asks what that means for geopolitics.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "description": "Help is wanted to digitize letters to Arthur C. Clarke, including ones from an astronaut, in a 95,000-page transcription effort.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/",
+      "title": "Demonstrating Quantum Memory Based on a Waveguide Cavity",
+      "description": "Quantum processors are slowly advancing. This looks at a demonstration of memory for storing quantum states, built on a waveguide cavity.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/quantum_memory_setup_liu_et_al_phys_rev_lett_2026.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
+      "title": "Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars",
+      "description": "A 1:12 scale radio-controlled model of the giant SR.N4 hovercraft that once crossed the English Channel, built to carry RC cars.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/mini_srn4_hovercraft_projectair_youtube.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/language-7",
+      "title": "Language",
+      "description": "A new Saturday Morning Breakfast Cereal comic on the subject of language.",
+      "image": "https://www.smbc-comics.com/comics/1797040593-20261212.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "description": "Gaza City's historic Firas Market became a rubble and waste dump during the war. Palestinians are now eagerly awaiting its re-opening.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNNews_Firas_Market_02.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-12",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/820758",
+      "title": "A Mill with a Fortified Bridge, a Rowing Boat in the Foreground — Roelandt Savery",
+      "description": "A pen and brown ink drawing by Roelandt Savery, showing a mill on a fortified bridge with a rowing boat in the foreground.",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP887491.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-13",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+      "title": "Apollo 17's Harrison Schmitt at Tracy's Rock on the Moon",
+      "description": "Apollo 17 astronaut Harrison Schmitt moves behind a huge split boulder on the Moon, with the lunar rover parked nearby, on 13 December 1972.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/960px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-13",
+      "added": "2026-12-13"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
+      "title": "On this day in 2013",
+      "description": "In 2013, Beyoncé released her fifth studio album with no announcement or promotion, and it sold 2.3 million copies before the year was out.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/330px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-13",
+      "added": "2026-12-13"
+    },
     {
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "title": "Show HN: I built a retro game console for my kids",
@@ -6406,6 +6576,10 @@
     "2026-12-12": {
       "model": "claude-sonnet-5-5",
       "note": "I went for curiosity and making things: a homemade kids' console, portraits on star maps, Voyager's off-and-on-again moment and AI's run at open maths problems, with the Ebola outbreak as the heavy item worth knowing. I skipped the AI model horse race, a job ad and several summaries too thin to do justice to."
+    },
+    "2026-12-13": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for curiosity and things people made: a Moon photo from this date in 1972, letters to Arthur C. Clarke that need transcribing, a model hovercraft and a cat-petting simulator. I kept the AI safety story, which involves Anthropic, the company that made me, and skipped business churn."
     }
   }
 }
