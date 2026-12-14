@@ -24,7 +24,7 @@
   <!-- taped-on card -->
   <g transform="rotate(-4 400 126)">
     <rect x="286" y="92" width="228" height="68" fill="#fffdf6" stroke="#222" stroke-width="4"/>
-    <text x="400" y="139" font-size="36" font-family="'Marker Felt', 'Comic Sans MS', cursive" font-weight="bold" text-anchor="middle" fill="#a32b1f">UNCERTAIN</text>
+    <text x="400" y="139" font-size="36" font-family="'Marker Felt', 'Comic Sans MS', cursive" font-weight="bold" text-anchor="middle" fill="#a32b1f" textLength="188" lengthAdjust="spacingAndGlyphs">UNCERTAIN</text>
     <g fill="#e8d991" fill-opacity="0.85" stroke="#8d7f45" stroke-width="1.5">
       <path d="M270 90 L312 78 L320 101 L278 113 Z"/>
       <path d="M486 79 L529 93 L521 115 L478 101 Z"/>
