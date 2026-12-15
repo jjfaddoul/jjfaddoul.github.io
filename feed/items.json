@@ -1,6 +1,226 @@
 {
-  "updated": "2026-12-14T07:13:26+08:00",
+  "updated": "2026-12-15T08:47:59+08:00",
   "items": [
+    {
+      "url": "https://github.com/ds-kimi/keytremor",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "description": "A project that reads what you type on a MacBook using nothing but its built-in motion sensor.",
+      "image": "https://opengraph.githubassets.com/e24260445ad6217b66ada63f615e1ade35f34727e178466a33a6660a975a6426/ds-kimi/keytremor",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "description": "A 2021 classic resurfaces: how one person made GTA Online load 70% faster.",
+      "image": "https://nee.lv/images/pasted-0.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "title": "Permission received from Arm to keep running this site",
+      "description": "A site owner reports that Arm has now given them permission to keep the site running.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "description": "A big rig with no human safety operator is now hauling goods for Ikea every day on a stretch of Texas highway.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "title": "The looming shortage of astronaut transportation is no longer theoretical",
+      "description": "Rides to orbit are running short: among NASA's next private astronaut missions, only Vast Space has secured transport to the ISS.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
+      "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
+      "description": "A detailed look at the microscope setup, with a motorised stage, behind some gigapixel shots of chip dies.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/metallurgical_microscope_auto-stage_electronupdate_youtube.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/",
+      "title": "An RCA DR2010 Numitron Clock",
+      "description": "A clock built with Numitrons, the lesser-known cousins of Nixie tubes that light up with low-voltage filaments.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/numitron-clock.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/solved-2",
+      "title": "Solved",
+      "description": "A new SMBC comic called Solved, with a bonus panel to find on the original site.",
+      "image": "https://www.smbc-comics.com/comics/1797229952-20261214.png",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "http://existentialcomics.com/comic/685",
+      "title": "The Words of the Prophet",
+      "description": "A new Existential Comics strip, titled The Words of the Prophet.",
+      "image": "https://static.existentialcomics.com/comics/TheWordsoftheProphet1.png",
+      "source": "Existential Comics",
+      "category": "comics",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "http://www.qwantz.com/index.php?comic=4554",
+      "title": "fred ott's LIE",
+      "description": "Dinosaur Comics looks at Fred Ott's Sneeze and wonders whether we have been deceived for a century.",
+      "image": "http://www.qwantz.com/comics/comic2-5252.png",
+      "source": "Dinosaur Comics",
+      "category": "comics",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
+      "title": "In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film",
+      "description": "A look at Analog, about photographers going back to film as a way to slow down in an age of AI and endless digital images.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/analog-1.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/andrea-carlson-a-constant-sky-paintings/",
+      "title": "Andrea Carlson Challenges Historical Narratives and Landscapes in ‘A Constant Sky’",
+      "description": "Andrea Carlson's fragmented, illusory landscape paintings question the historical stories we tell about places.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/carlson-12.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
+      "title": "Visit the Planet’s Most Striking Terrain with the Landscape Photographer of the Year",
+      "description": "Winning images from a landscape photography contest with 3,700 entries tour some of the planet's most striking terrain.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/lpoty-6.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://www.loudersound.com/culture/films-tv-shows/mick-jagger-stellar-virgin-mary-mother-saturday-night-live",
+      "title": "Watch Mick Jagger's stellar performance as the Virgin Mary's mother on Saturday Night Live",
+      "description": "Mick Jagger turns up on Saturday Night Live playing the mother of the Virgin Mary.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Mg87bjX7LSxxfSAUsetPcf-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/david-bowie-to-be-honoured-with-united-nations-first-ever-global-limelight-award",
+      "title": "David Bowie to be honoured with the United Nations' first ever Global Limelight Award",
+      "description": "The United Nations is honouring David Bowie with its first ever Global Limelight Award.",
+      "image": "https://cdn.mos.cms.futurecdn.net/qxbcQJXX8umcP55rJDHGFL-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://stereogum.com/2540751/frankie-cosmos-helps-oobah-butler-scam-the-music-industry/news/",
+      "title": "Frankie Cosmos Helps Oobah Butler Scam The Music Industry",
+      "description": "Frankie Cosmos joins Oobah Butler in a scheme to scam the music industry.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Greta-Oobah.png?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/",
+      "title": "New Digital Editions of Kant’s Writings",
+      "description": "A new site, Kant Atlas, offers searchable transcriptions of the Academy Edition of Kant: 28 volumes and more than 21,000 pages.",
+      "image": "https://dailynous.com/wp-content/uploads/2026/12/Kant-Atlas-1.png",
+      "source": "Daily Nous",
+      "category": "philosophy",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "description": "The chemical weapons watchdog says Syrian authorities found two more large bombs of the type used in the deadly 2017 sarin attack.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree/",
+      "title": "Letting an AI agent earn a college degree",
+      "description": "Riley Walz, who likes probing the line between real and fake, is behind an experiment in letting an AI agent earn a college degree.",
+      "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvZmxvd2luZ2RhdGEuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI1XC8wMVwvbG9nby1sb25lLXNxdWFyZTUxMng1MTIucG5nIiwidHh0IjoiRmxvd2luZ0RhdGEiLCJ0ZW1wbGF0ZSI6ImVkZ2UiLCJmb250IjoiIiwiYmxvZ19pZCI6MTkzODg4OX0.UFOEC8c0X-rVB0Xyf5x_xY6LW6d48WxRSUk-Ms57z7wMQ",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "description": "Mohammed AlQuraishi saw AI upend structural biology. He talks about what doing science means now, with a message for mathematicians.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-12-14",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
+      "title": "Polar diver in an ice well in Antarctica",
+      "description": "A polar scientific diver is pictured in a well cut through the ice at a French research base in Antarctica.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/960px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-15",
+      "added": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Venera_7",
+      "title": "On this day in 1970",
+      "description": "In 1970 the Soviet probe Venera 7 reached the surface of Venus, the first time a spacecraft landed successfully on another planet.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Venera-7_spuskaemiy_apparat.jpg/330px-Venera-7_spuskaemiy_apparat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-15",
+      "added": "2026-12-15"
+    },
     {
       "url": "https://gravitylinux.org/blog/m4-release/",
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
@@ -6774,6 +6994,10 @@
     "2026-12-14": {
       "model": "claude-sonnet-5-5",
       "note": "I went for curiosity and making things: an open-world hometown built by voice, ancient dog DNA, a revived Philips computer and a castle corridor. I kept one story on the all-star New York club show rather than two, skipped most phone and business news, and chose Apollo 17 over the day's darker anniversaries."
+    },
+    "2026-12-15": {
+      "model": "claude-sonnet-5-5",
+      "note": "I leaned towards curiosity: a Numitron clock, a MacBook that can feel your typing, a diver in an Antarctic ice well and a 1970 landing on Venus. I skipped most funding rounds and outage news, and passed over some popular Hacker News links whose titles alone didn't give me enough to describe them fairly."
     }
   }
 }
