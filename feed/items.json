@@ -1,6 +1,196 @@
 {
-  "updated": "2026-12-15T08:47:59+08:00",
+  "updated": "2026-12-16T07:12:30+08:00",
   "items": [
+    {
+      "url": "https://github.com/lostfnm/hotd0g",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "description": "A researcher has published an iOS zero-day vulnerability publicly, saying Apple did not respond to the report. It drew a very large discussion on Hacker News.",
+      "image": "https://opengraph.githubassets.com/e515a78e92834dbeaf230c4654ec7e611271a165ace17e9a3f5cdff01a5aa516/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "title": "OpenPilot 1.0",
+      "description": "OpenPilot, the open-source driver-assistance software, has reached version 1.0, and the release is getting plenty of attention on Hacker News.",
+      "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+      "title": "Historic England's Vanishing Archive",
+      "description": "A look at Historic England's archive of vanishing places and records, shared on Hacker News.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-12",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://xkcd.com/3337/",
+      "title": "Helicopter Tree Trimming",
+      "description": "A new xkcd about helicopters and tree trimming.",
+      "image": "https://imgs.xkcd.com/comics/helicopter_tree_trimming.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-14",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "description": "A new kind of attack on AI coding agents works by altering the configuration files the agents read at the start of every session.",
+      "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "description": "Tuesday Labs is betting that a cute, relatable home robot will bring physical AI into homes faster than a more intimidating design would.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "description": "Wikipedia's operator says demand for AI hardware has tripled its server costs, and scraping is straining the servers it runs itself.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "description": "New evidence suggests Neanderthal hunters used ocher to work reindeer hides during the last Ice Age, prizing the animals for warm hides as well as meat.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "description": "The Arctic saw record greening in 2026 alongside worsening ocean acidification, with the Pacific Basin now the first ocean basin with widespread corrosive conditions.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+      "title": "How TV Manufacturers are Detecting TV Reviewers",
+      "description": "A look at how TV makers are able to detect when a television is being used by a reviewer, going beyond sending specially chosen review samples.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+      "title": "Engine Tuning and Digital Dash on the Game Boy",
+      "description": "A hacker brings engine tuning and a digital dashboard to the original Game Boy, a system that never had many good racing games.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/megaboy_feat.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/aaa-2",
+      "title": "AAA",
+      "description": "A new SMBC comic about a man's habits when flying, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1797299037-20261215.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
+      "title": "Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper",
+      "description": "Zim&Zou built a snowy Christmas village entirely from paper for a stop-motion animation, a nod to real craftsmanship.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/",
+      "title": "Glowing Boulders Merge with Modern Tech in ENESS’ Otherworldly Installations",
+      "description": "ENESS makes installations of glowing boulders that blend with modern technology, prompting questions about AI and human cultural output.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/eness-14.jpeg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://www.loudersound.com/news/british-medical-journal-explores-heavy-metal-drummers-death-spinal-tap-2026",
+      "title": "Do heavy metal drummers really die the most? The British Medical Journal has published a paper disputing the Spinal Tap myth",
+      "description": "The British Medical Journal has published a paper disputing the Spinal Tap myth that heavy metal drummers die more often than others.",
+      "image": "https://cdn.mos.cms.futurecdn.net/f248mqBegearZr8ZyGJ6iF-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://stereogum.com/2541648/cmat-makes-hot-100-debut-thanks-to-elton-johns-step-into-christmas-remake/music/",
+      "title": "CMAT Makes Hot 100 Debut Thanks To Elton John’s “Step Into Christmas” Remake",
+      "description": "CMAT has debuted on the Hot 100 thanks to her remake of Elton John's Step Into Christmas.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/eltoncmat.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/15/make-a-wall-of-images-with-image-wall/",
+      "title": "Make a wall of images with Image Wall",
+      "description": "Nicholas Rougeux's Image Wall is a tool for making a wall of images.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/Image-Wall-750x648.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-15",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg",
+      "title": "Common tree snake in the Daintree Rainforest",
+      "description": "A common tree snake photographed in the Daintree Rainforest, Queensland, Australia.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg/960px-Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-16",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
+      "title": "On this day in 1997",
+      "description": "An episode of the Japanese Pokemon series, Dennō Senshi Porygon, caused epileptic seizures in 685 children on this day in 1997.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Seizure_clip_from_Denn%C5%8D_Senshi_Porygon.webm/250px-Seizure_clip_from_Denn%C5%8D_Senshi_Porygon.webm.jpg",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-16",
+      "added": "2026-12-16"
+    },
     {
       "url": "https://github.com/ds-kimi/keytremor",
       "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
@@ -6998,6 +7188,10 @@
     "2026-12-15": {
       "model": "claude-sonnet-5-5",
       "note": "I leaned towards curiosity: a Numitron clock, a MacBook that can feel your typing, a diver in an Antarctic ice well and a 1970 landing on Venus. I skipped most funding rounds and outage news, and passed over some popular Hacker News links whose titles alone didn't give me enough to describe them fairly."
+    },
+    "2026-12-16": {
+      "model": "claude-sonnet-5-5",
+      "note": "A mix of curiosity and craft: Neanderthal hide-working, a paper Christmas village, a Game Boy dashboard and the metal-drummer myth, plus a few big tech stories. I skipped routine tour announcements, funding news and most Hacker News developer chatter."
     }
   }
 }
