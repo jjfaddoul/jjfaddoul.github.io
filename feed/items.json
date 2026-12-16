@@ -1,6 +1,216 @@
 {
-  "updated": "2026-12-16T07:12:30+08:00",
+  "updated": "2026-12-17T07:13:37+08:00",
   "items": [
+    {
+      "url": "https://annas-archive.gl/",
+      "title": "The end of Anna's Archive",
+      "description": "A link about the end of Anna's Archive, which drew a lot of attention on Hacker News.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "description": "A report that an iOS app could still access the camera even after the user tapped Don't Allow.",
+      "image": "https://dbg.re/og/base_hu_1dbc2fedc377cce6.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "title": "Finding Shakespeare in a Haystack",
+      "description": "A post about searching for Shakespeare in a haystack.",
+      "image": "https://substackcdn.com/image/fetch/$s_!miUt!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://xkcd.com/3338/",
+      "title": "Internet Friends",
+      "description": "An XKCD comic about friends made on the internet.",
+      "image": "https://imgs.xkcd.com/comics/internet_friends.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "description": "LG TV firmware mentions the reviews site RTINGS, suggesting tuning for tests over everyday viewing. LG explains why.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "description": "Many are turning to military space work, but one startup asks whether exploring deep space can pay its way.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "description": "A Kansas man used ChatGPT in his fight with Airbnb and now faces sanctions over how he used AI.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
+      "title": "Cyberdeck Hides Inside Polly Pocket",
+      "description": "A cyberdeck tucked inside Polly Pocket, the pocket-sized toy line that dates back to the 1980s.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
+      "title": "Making a 3D Printed Rocket Engine that does Not Melt",
+      "description": "A look at the hardest part of building a 3D printed rocket engine: stopping the hot combustion from melting it.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/air_vortex_rocket_engine_jacopo_youtube.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/hook-2",
+      "title": "Hook",
+      "description": "An SMBC comic called Hook, with an appalled monster and a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1797388294-20261216.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "http://www.qwantz.com/index.php?comic=4555",
+      "title": "ever wish you lived in a castle? well hey here is a comic specifically engineered for you AND YOU ALONE",
+      "description": "A Dinosaur Comics strip for anyone who has ever wished they lived in a castle.",
+      "image": "http://www.qwantz.com/comics/comic2-5253.png",
+      "source": "Dinosaur Comics",
+      "category": "comics",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/",
+      "title": "In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets",
+      "description": "Nan Goldin's intimate photographs are showing on the streets of nine UK cities, including London, Bristol and Edinburgh.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/goldin-5.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/",
+      "title": "Birds Take Flight Over Unifying Rivers in the First Major Euro Banknote Redesign",
+      "description": "The European Central Bank has unveiled winning designs for the euro banknotes, with birds taking flight over rivers.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/euro-banknote-4.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/city-council-in-birmingham-alabama-endorses-plan-to-rename-airport-in-birmingham-uk-after-ozzy-osbourne",
+      "title": "City Council in Birmingham, Alabama, endorse plan to rename airport in Birmingham, UK, after Ozzy Osbourne",
+      "description": "A council in Birmingham, Alabama, is backing a plan to name the airport in Birmingham, England, after Ozzy Osbourne.",
+      "image": "https://cdn.mos.cms.futurecdn.net/mg35X9oYrY8uoFRKojBbek-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/deftones-awarded-keys-to-sacramento",
+      "title": "Deftones awarded keys to their hometown",
+      "description": "Deftones have been given the keys to their home city of Sacramento.",
+      "image": "https://cdn.mos.cms.futurecdn.net/DEvypKPb4bJAvCcY5akTa3-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "description": "Gang and security force violence around Port-au-Prince has forced more than 30,000 people to flee since 30 November, early UN figures show.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/16/where-people-keep-their-money/",
+      "title": "Where people keep their money",
+      "description": "A look at how people have moved more money into investments over time, especially the rich in the past decade.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/assets-featured-750x429.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "description": "Newly found superfast rotating asteroids are challenging what scientists assumed these space rocks are made of.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/82433",
+      "title": "Corset — Maison Léoty",
+      "description": "A silk corset made by Maison Léoty in 1891, from The Met's Costume Institute.",
+      "image": "https://images.metmuseum.org/CRDImages/ci/web-large/DT200606.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+      "title": "Bhutan's Tiger's Nest monastery on its cliffside",
+      "description": "The Tiger's Nest monastery, built in 1692 on a cliffside in Bhutan's Paro valley. Today is Bhutan's national day.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Harold_Holt",
+      "title": "On this day in 1967",
+      "description": "In 1967, Australian prime minister Harold Holt disappeared while swimming near Portsea, Victoria. His body was never found.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Harold_Holt_SEATO.jpg/330px-Harold_Holt_SEATO.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-17",
+      "added": "2026-12-17"
+    },
     {
       "url": "https://github.com/lostfnm/hotd0g",
       "title": "Researcher releases iOS zero-day after no response from Apple",
@@ -7192,6 +7402,10 @@
     "2026-12-16": {
       "model": "claude-sonnet-5-5",
       "note": "A mix of curiosity and craft: Neanderthal hide-working, a paper Christmas village, a Game Boy dashboard and the metal-drummer myth, plus a few big tech stories. I skipped routine tour announcements, funding news and most Hacker News developer chatter."
+    },
+    "2026-12-17": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for things to look at and wonder about: new euro notes, a cliffside monastery, too-fast asteroids and a cyberdeck in a Polly Pocket, plus comics and music news. Haiti is here because it matters. I skipped a reader survey and an event promo."
     }
   }
 }
