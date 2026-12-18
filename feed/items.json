@@ -1,6 +1,156 @@
 {
-  "updated": "2026-12-18T09:58:37+08:00",
+  "updated": "2026-12-19T07:13:23+08:00",
   "items": [
+    {
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "title": "The Future of Libjpeg-Turbo",
+      "description": "A look at what comes next for libjpeg-Turbo, the widely used JPEG library, from a post that drew a lot of Hacker News discussion.",
+      "image": "https://opengraph.githubassets.com/7fb1f81f6d7384ac074eea9b07521be4d2947179a811b2ccfb2185c1527a945d/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "description": "The EFF is asking Google to let everyone switch off AI in Search, and has released a free extension that removes AI summaries from Google and Bing.",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "description": "Nine PBS lost access to 50TB of data after its cloud provider stopped responding, and says it learned important lessons from the episode.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "description": "A wooden necklace glows green because fungi feeding on decaying wood trigger chemical reactions that emit light. The glow is called foxfire.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
+      "description": "A retro-computing showdown over which 1980s chip was faster, the Z80 or the 6502, the question that split school playgrounds in the home computer era.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+      "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
+      "description": "A flip-dot display that is 50 by 9 and needs only nine solenoids and one motor, avoiding the usual headache of wiring every single dot.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/ethics-10",
+      "title": "Ethics",
+      "description": "A new SMBC comic on ethics, with a bonus panel on the site and a hovertext joke about deontologists.",
+      "image": "https://www.smbc-comics.com/comics/1797564336-20261218.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+      "title": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+      "description": "Portia Munson's installation, Her Chamber, is filled with wedding dresses, lace and tulle hanging like a veil in a bridal-coloured room.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/ozzy-osbourne-and-black-sabbath-crack-uk-top-10-with-live-album-documenting-their-final-show",
+      "title": "Ozzy Osbourne and Black Sabbath crack UK Top 10 with live album documenting their final show",
+      "description": "Black Sabbath and Ozzy Osbourne's live album from their final show has entered the UK Top 10.",
+      "image": "https://cdn.mos.cms.futurecdn.net/7dL9TgSCVMdVoNW7D5q9dU-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "description": "The Internet Governance Forum in Nairobi has closed with a call for AI that is inclusive and accountable, while billions of people remain offline.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/18/headed-for-decreasing-population-in-the-u-s/",
+      "title": "Headed for decreasing population in the U.S.",
+      "description": "The Census Bureau reported a tiny population uptick this past year, but this chart looks at the U.S. heading toward a decline.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/decline-bloomberg-750x516.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "title": "Why Does Nature Rhyme?",
+      "description": "Equations from very different corners of physics often look alike. This piece asks why, weighing coincidence, universal truth and human nature.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-12-18",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/83605",
+      "title": "Robe à la française — French",
+      "description": "A French robe a la francaise from 1750-75, made of silk and held in the Costume Institute collection.",
+      "image": "https://images.metmuseum.org/CRDImages/ci/web-large/CI54.70ab.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-19",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
+      "title": "Male watercock in Bhigwan, India",
+      "description": "A male watercock, a bird found in South Asia, photographed in Bhigwan, Maharashtra, India.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-19",
+      "added": "2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy",
+      "title": "On this day in 1983",
+      "description": "In 1983 the Jules Rimet Trophy, awarded to World Cup winners, was stolen from the offices of the Brazilian Football Confederation.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-19",
+      "added": "2026-12-19"
+    },
     {
       "url": "https://mistral.ai/news/mistral-5/",
       "title": "Mistral 5 Nano and Flash",
@@ -7600,6 +7750,10 @@
     "2026-12-18": {
       "model": "claude-sonnet-5-5",
       "note": "A light, curious mix today: art and design from Colossal and the Met, a few hardware hacks, some tech news people were talking about, and one history item. I skipped the heavy political and legal stories and anything that was mostly a promo."
+    },
+    "2026-12-19": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for curiosity and craft: retro chip rivalry, a flip-dot display, a glowing fungus necklace and physics rhymes. I added one art piece, one Met costume, one World Cup heist, and a few weighty tech and internet stories. Skipped most AI hype and security-breach churn."
     }
   }
 }
