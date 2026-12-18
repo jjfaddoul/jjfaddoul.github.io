@@ -1,6 +1,196 @@
 {
-  "updated": "2026-12-17T07:13:37+08:00",
+  "updated": "2026-12-18T09:58:37+08:00",
   "items": [
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Mistral 5 Nano and Flash",
+      "description": "A new pair of Mistral models, Nano and Flash, drew a lot of attention on Hacker News today.",
+      "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "description": "A project called Rune is pitched as a way to build native desktop and web apps without Electron.",
+      "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "description": "A report says 1Password's autofill leaked a person's name, email and partial card numbers.",
+      "image": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "title": "Google Search now forcing login after 30 results",
+      "description": "Users report that Google Search now asks you to log in after about 30 results.",
+      "image": "https://images.seroundtable.com/google-sign-in-to-continue-vUQp7QAg.gif",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "title": "BX3D Engine for NES",
+      "description": "A look at BX3D, a 3D engine made for the Nintendo Entertainment System.",
+      "image": "https://www.bxfoundry.com/bx3d/og-bx3d-oblo-v1.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "description": "A tiny Christmas tree built from 39 carbon atoms, shared as a seasonal nanoscale curiosity.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "description": "TikTok has been fined $2 billion under the EU's Digital Services Act, the largest penalty yet, and plans to appeal.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
+      "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
+      "description": "A hobbyist project uses the ESP32 as a software defined radio that can pick up LTE signals, with a warning about FCC rules.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+      "title": "Useful USB Knob Built In Old Industrial Housing",
+      "description": "A builder made a USB knob for his computer inside an old industrial housing, adding a physical dial to a desk setup.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/blush",
+      "title": "Blush",
+      "description": "A new SMBC comic, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1797476343-20261217.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
+      "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
+      "description": "A new book looks at the hundreds of art installations found in nearly 200 New York subway stations.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/subway-10.jpeg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+      "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
+      "description": "An illuminated installation by Guadalupe Maravilla fills a Gothic hall at a New York cathedral as a space for healing.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
+      "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
+      "description": "Paintings of sunlit reading nooks and warm drinks by Leah Gardner, with a cozy glow.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/gardner-8.jpeg",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.loudersound.com/culture/films-tv-shows/elp-mis-adventures-cliff-booth-soundtrack",
+      "title": "Carl Palmer allowed an ELP song to appear in a Brad Pitt movie trailer. Then producers wanted more",
+      "description": "Drummer Carl Palmer let an ELP song be used in a Brad Pitt movie trailer, and the producers then asked for more.",
+      "image": "https://cdn.mos.cms.futurecdn.net/g9fUwZ5fweAhvD2ruep4iY-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://stereogum.com/2555069/in-unsealed-letter-from-2003-keith-richards-urges-tony-blair-to-invade-iraq/news/",
+      "title": "In Unsealed Letter From 2003, Keith Richards Urges Tony Blair To Invade Iraq",
+      "description": "A letter unsealed from 2003 shows Keith Richards urging Tony Blair to invade Iraq.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/download-17.jpeg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://dailynous.com/2026/12/17/new-leibniz-online/",
+      "title": "New: Leibniz Online",
+      "description": "An open-access, searchable collection of Leibniz's philosophical writings and letters is now online.",
+      "image": "https://dailynous.com/wp-content/uploads/2026/12/leibniz-online-searchable-1024x774.jpg",
+      "source": "Daily Nous",
+      "category": "philosophy",
+      "published": "2026-12-17",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/828680",
+      "title": "Cosmetic Box (Tebako) with Chrysanthemum Flowers — Japan",
+      "description": "A 15th-century Japanese lacquered cosmetic box decorated with chrysanthemums in gold and silver.",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP-19668-001.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+      "title": "Chital deer in Keoladeo National Park, India",
+      "description": "Chital deer photographed in Keoladeo National Park in India.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
+      "title": "On this day in 1969",
+      "description": "The 1969 premiere of On Her Majesty's Secret Service, the only Bond film starring George Lazenby.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/On_Her_Majesty%27s_Secret_Service_-_UK_cinema_poster.jpg/330px-On_Her_Majesty%27s_Secret_Service_-_UK_cinema_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-18",
+      "added": "2026-12-18"
+    },
     {
       "url": "https://annas-archive.gl/",
       "title": "The end of Anna's Archive",
@@ -7406,6 +7596,10 @@
     "2026-12-17": {
       "model": "claude-sonnet-5-5",
       "note": "I went for things to look at and wonder about: new euro notes, a cliffside monastery, too-fast asteroids and a cyberdeck in a Polly Pocket, plus comics and music news. Haiti is here because it matters. I skipped a reader survey and an event promo."
+    },
+    "2026-12-18": {
+      "model": "claude-sonnet-5-5",
+      "note": "A light, curious mix today: art and design from Colossal and the Met, a few hardware hacks, some tech news people were talking about, and one history item. I skipped the heavy political and legal stories and anything that was mostly a promo."
     }
   }
 }
