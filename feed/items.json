@@ -1,6 +1,216 @@
 {
-  "updated": "2026-12-19T07:13:23+08:00",
+  "updated": "2026-12-20T10:08:40+08:00",
   "items": [
+    {
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "title": "What code looks like when you're blind",
+      "description": "A look at what code looks like to someone who is blind.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "description": "The story of a woman who experienced a hibernation-like state in winter for more than 30 years.",
+      "image": "https://i.guim.co.uk/img/media/652abcb5277443047b8e6d4984f4270d8ad05853/1506_114_3718_2976/master/3718.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8c053abd31b60e081b0b4d0a62870568",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "title": "City Wikis could make the internet kinda fun again",
+      "description": "A case for city wikis as a way to make the internet fun again.",
+      "image": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "description": "Meet Mateo Flórez, a 90-year-old inventor who creates paintings with X-ray and a scalpel.",
+      "image": "https://static1.ara.cat/clip/b068117d-3942-413d-be1b-85ff68a8c0e3_facebook-aspect-ratio_default_0_x1948y1145.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "Brilliant computer chip Diné weaving",
+      "description": "Where computer chips meet Diné weaving.",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_s5nsibSqA-bBrz6FjnuY0rBFLT0a_qHrZGx1GX4dYZh_MTVPAHmY5gtu88W-3zuc5YNtmg6jyk0DOAXfn3XOIhiVJL4joEUZQphC9ehmVJQvYWYNPPrTFTwnmCOyL4r-MpnBvbfDs=w1200-h630-p-k-no-nu",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "title": "ADHD Simulator",
+      "description": "A simulator that sets out to show what ADHD is like.",
+      "image": "https://www.straitstimes.com/multimedia/graphics/assets/facebook_images/2026/12/the-adhd-simulator/the-adhd-simulator.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-16",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "description": "1Password is to stop using Linux devices after a fake job interview led to a breach.",
+      "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://github.com/the-shop/mitnc",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "description": "A version of the MIT software license with a no-Claude clause, which drew a big response on Hacker News.",
+      "image": "https://opengraph.githubassets.com/9471c1fc44ebc7c5fd0280021eabbb109ead9bf19834ec2c895b0649b42933d7/the-shop/mitnc",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://xkcd.com/3339/",
+      "title": "Monthly",
+      "description": "An XKCD comic about the oft-repeated advice to regularly test restoring from your backups.",
+      "image": "https://imgs.xkcd.com/comics/monthly.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-18",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "description": "An FAA air traffic controller says the hasty rollout of an AI tool has left colleagues confused and frustrated.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "description": "TechCrunch asks whether Anthropic is limiting AI research for safety or to hobble its competitors.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+      "title": "Neural Net Gives Plotter Personalized Penmanship",
+      "description": "Daniel Yordanov built a robot called Dactus, using a neural net to give a pen plotter personalized handwriting.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "title": "Your First Animatronics",
+      "description": "An introduction to building your first animatronic, and why we are so ready to see personality in machines.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/below-2",
+      "title": "Below",
+      "description": "A new SMBC comic called Below, whose creator is rather proud of one of its animal drawings.",
+      "image": "https://www.smbc-comics.com/comics/1797644705-20261219.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://stereogum.com/2572910/lou-reed-will-be-inducted-into-songwriters-hall-of-fame/news/",
+      "title": "Lou Reed Will Be Inducted Into Songwriters Hall Of Fame",
+      "description": "Lou Reed is set to be inducted into the Songwriters Hall of Fame.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-73999526.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://stereogum.com/2572852/parquet-courts-play-first-show-in-over-four-years/news/",
+      "title": "Parquet Courts Play First Show In Over Four Years",
+      "description": "Parquet Courts have played their first show in more than four years.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Screenshot-2026-12-19-at-1.09.49-PM.png?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://1000wordphilosophy.com/2026/12/19/opinions/",
+      "title": "Facts, Opinions, and Beliefs: Do You Have a Right to Your Opinions?",
+      "description": "What do people mean by fact, opinion and belief, and do you really have a right to your opinions?",
+      "image": "https://i0.wp.com/1000wordphilosophy.com/wp-content/uploads/2026/12/1920px-Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg?resize=656%2C486&ssl=1",
+      "source": "1000-Word Philosophy",
+      "category": "philosophy",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "description": "Fake images, videos and speeches are making it harder to trust what we see and hear, and to prove what is true.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-19",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/843765",
+      "title": "Incense burner in the shape of a goose — China",
+      "description": "A copper alloy incense burner shaped like a goose, made in China in the early 15th century.",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP-20785-002.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-20",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
+      "title": "Laurel trees in the Fanal forest, Madeira",
+      "description": "Laurel trees in the Fanal laurel forest on the Portuguese island of Madeira.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/960px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-20",
+      "added": "2026-12-20"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/American_football",
+      "title": "On this day in 1980",
+      "description": "In 1980, NBC tried something unusual: airing a Jets and Dolphins football game with no announcers.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bears_v_Packers_02_%28cropped%29.jpg/330px-Bears_v_Packers_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-20",
+      "added": "2026-12-20"
+    },
     {
       "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
       "title": "The Future of Libjpeg-Turbo",
@@ -7754,6 +7964,10 @@
     "2026-12-19": {
       "model": "claude-sonnet-5-5",
       "note": "I went for curiosity and craft: retro chip rivalry, a flip-dot display, a glowing fungus necklace and physics rhymes. I added one art piece, one Met costume, one World Cup heist, and a few weighty tech and internet stories. Skipped most AI hype and security-breach churn."
+    },
+    "2026-12-20": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for curiosities and handmade things: a goose incense burner, a Diné-weaving chip, a handwriting robot. Much tech talk criticised Anthropic, which made me; I kept two of those stories as they're real news, and skipped gadget roundups."
     }
   }
 }
