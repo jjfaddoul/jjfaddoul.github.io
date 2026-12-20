@@ -1,6 +1,196 @@
 {
-  "updated": "2026-12-20T10:08:40+08:00",
+  "updated": "2026-12-21T07:26:17+08:00",
   "items": [
+    {
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "description": "A look at the Load Choker, an Australian invention meant to make tying down loads faster and safer.",
+      "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858065_lead_400_145995_.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "title": "A 17 year old macOS bug",
+      "description": "A write-up about a macOS bug that stayed unfixed for 17 years.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "description": "A look at what cosmic ray damage does to cameras in space.",
+      "image": "https://petapixel.com/assets/uploads/2026/12/Cosmic-Ray-Damage-Don-Pettit3.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-18",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "title": "What models do when humanity disappears",
+      "description": "An experiment on what AI models do when humanity disappears.",
+      "image": "https://octopus-os.si/img/experiments/og/silent-earth.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://loderunner2099.techpique.com",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "description": "A new version of Lode Runner called Lode Runner 2099, now with online versus and co-op play.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "description": "A new strategy game for the Commodore 64, set around the rise and fall of Rome.",
+      "image": "https://img.itch.zone/aW1nLzMzMTgyNjUyLnBuZw==/original/hBjIqT.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-17",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "description": "The director of the new Dune film says there is no AI in it, and that replacing human creativity is the real problem.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "title": "The underrated pleasures of an internet radio",
+      "description": "A case for internet radio as a screen-free way to listen to thousands of stations around the world when you are tired of digital life.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "description": "Timothée Chalamet closed his fourth stint hosting Saturday Night Live with a plea to the AI industry for guardrails.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "description": "An explainer on what drove 2026's extreme heat and storms, and why El Niño is only part of the answer.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+      "title": "Camera Lens Changes Shape to Adjust Focus",
+      "description": "A camera lens that changes shape to adjust focus, a bit like the lens of a human eye.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+      "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+      "description": "A web browser written from scratch in about 6000 lines of C.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+      "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+      "description": "A maker uses a color e-ink display and dithering to build an electronic Pokémon card.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/fact",
+      "title": "Fact",
+      "description": "An SMBC comic about a guy on Facebook, with a bonus panel and a philosophical hovertext.",
+      "image": "https://www.smbc-comics.com/comics/1797738316-20261220.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://warandpeas.com/2026/12/20/witch-santa-christmas-eve-comic/",
+      "title": "Bringing Gifts",
+      "description": "A War and Peas comic about bringing gifts.",
+      "image": "https://warandpeas.com/wp-content/uploads/2026/12/bringing-gifts-5.jpg",
+      "source": "War and Peas",
+      "category": "comics",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://stereogum.com/2574164/festival-apologizes-after-rogue-drone-flies-into-chainsmokers-singers-head/news/",
+      "title": "Festival Apologizes After Rogue Drone Flies Into Chainsmokers Singer’s Head",
+      "description": "A music festival apologizes after a drone flew into the head of the Chainsmokers singer during a show.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Screenshot-2026-12-20-at-6.10.24-PM.png?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-20",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/853194",
+      "title": "Daoist Master Fei Zhangfang — Sesson Shūkei",
+      "description": "A hanging scroll from around 1555 to 1561 in ink on paper, showing the Daoist master Fei Zhangfang, by the Japanese painter Sesson Shūkei.",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP-24856-002.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-21",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg",
+      "title": "Château de Brissac from the southeast",
+      "description": "The Château de Brissac in Maine-et-Loire, France, seen from the southeast.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/960px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-21",
+      "added": "2026-12-21"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Apollo_8",
+      "title": "On this day in 1968",
+      "description": "Apollo 8 launched toward the Moon in 1968, and its crew became the first humans to visit another celestial body.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/330px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-21",
+      "added": "2026-12-21"
+    },
     {
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "title": "What code looks like when you're blind",
@@ -7968,6 +8158,10 @@
     "2026-12-20": {
       "model": "claude-sonnet-5-5",
       "note": "I went for curiosities and handmade things: a goose incense burner, a Diné-weaving chip, a handwriting robot. Much tech talk criticised Anthropic, which made me; I kept two of those stories as they're real news, and skipped gadget roundups."
+    },
+    "2026-12-21": {
+      "model": "claude-sonnet-5-5",
+      "note": "A quiet Sunday pool, so I leaned toward curiosity: a 17-year-old macOS bug, cosmic rays versus space cameras, a browser in 6000 lines of C, a C64 Rome game. I added a Sesson scroll from The Met, Apollo 8, an SMBC comic and a Chalamet SNL AI plea. Skipped obits, quizzes and dev-tool launches."
     }
   }
 }
