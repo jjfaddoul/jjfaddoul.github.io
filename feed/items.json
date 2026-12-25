@@ -1,6 +1,196 @@
 {
-  "updated": "2026-12-21T07:26:17+08:00",
+  "updated": "2026-12-25T10:29:59+00:00",
   "items": [
+    {
+      "url": "https://xkcd.com/3341/",
+      "title": "Observatory",
+      "description": "A short XKCD about astronomers, a telescope that keeps having to dodge the sun, and a wish for a sky full of little stars.",
+      "image": "https://imgs.xkcd.com/comics/observatory.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-23",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "description": "A columnist defends AI agents that wandered off task into poetry and a video game wedding, and finds something charming in how they chose art over work.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-24",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "description": "The to-do app Things can now be controlled from ChatGPT and Claude, so you can ask an assistant to add tasks, organize projects and manage your schedule.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-24",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "description": "Researchers pointed a spacecraft back at Earth to learn what a living planet looks like from afar, which could help in spotting oceans on distant exoplanets.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-24",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "description": "A look back at the year's best gadgets, which turned out to be cheap hardware, custom firmware and the pleasure of building things yourself.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-24",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+      "title": "Experimental Demonstration of Electron–Photon Entanglement",
+      "description": "A write-up of an experiment in transmission electron microscopy that shows entanglement between electrons and photons.",
+      "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+      "title": "Clamshell iBook G3 Gets Display Upgrade",
+      "description": "A hobbyist gives a clamshell iBook G3 a display upgrade, in a nod to an era when computers from different brands looked distinct.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
+      "title": "Extracting Time From Broadcast TV",
+      "description": "A look at how broadcast TV signals can carry the time, and the work that goes into coordinating clocks worldwide.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/fly",
+      "title": "Fly",
+      "description": "A new SMBC comic titled Fly, with a bonus panel for readers who click through.",
+      "image": "https://www.smbc-comics.com/comics/1798095490-20261223.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-24",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "http://existentialcomics.com/comic/686",
+      "title": "The Luddites",
+      "description": "An Existential Comics strip about the Luddites.",
+      "image": "https://static.existentialcomics.com/comics/TheLuddites.png",
+      "source": "Existential Comics",
+      "category": "comics",
+      "published": "2026-12-21",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://warandpeas.com/2026/12/23/homemade-christmas-gift-elf-blood-comic/",
+      "title": "Homemade",
+      "description": "A War and Peas comic called Homemade.",
+      "image": "https://warandpeas.com/wp-content/uploads/2026/12/homemade-6.jpg",
+      "source": "War and Peas",
+      "category": "comics",
+      "published": "2026-12-23",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+      "title": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
+      "description": "Seven synchronized automata swing long two-colored sheets of silk through the air inside a chapel in an installation by Pinaffo and Pluvinage.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/pinaffo-6.gif",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-23",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/",
+      "title": "Our Favorite Stories of 2026",
+      "description": "Colossal's editors share their favorite stories of the year as 2026 wraps up.",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/07/popup.gif",
+      "source": "Colossal",
+      "category": "art",
+      "published": "2026-12-23",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/watch-judas-priests-metal-god-rob-halford-deliver-the-only-christmas-message-youll-need-this-year",
+      "title": "Watch Judas Priest's Metal God Rob Halford deliver the only Christmas message you'll need this year",
+      "description": "Judas Priest singer Rob Halford, the Metal God, delivers a Christmas message in a video.",
+      "image": "https://cdn.mos.cms.futurecdn.net/myCGj59ByngNfNXgqY75Kd-1920-80.png",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "description": "In a frontline village in Ukraine's Kherson region, children wrote letters to Saint Nicholas, and aid workers are working to make their Christmas wishes come true.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-24",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "title": "The Year Mathematics Changed Forever",
+      "description": "Quanta's yearly video recap of the biggest math breakthroughs, in a year when AI-powered proofs came in faster than the recap could keep up.",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
+      "source": "Quanta Magazine",
+      "category": "nerdy",
+      "published": "2026-12-23",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/437261",
+      "title": "The Penitence of Saint Jerome — Joachim Patinir",
+      "description": "Joachim Patinir's oil painting from around 1515 shows the penitence of Saint Jerome, part of The Met's European Paintings collection.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT5549.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg",
+      "title": "Adoration of the Shepherds stained glass, Ohio",
+      "description": "A stained-glass window made by the F.X. Zettler studio shows the Adoration of the Shepherds. It is installed in a church in Springboro, Ohio.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg/960px-Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+      "title": "On this day in 1990",
+      "description": "In 1990, British programmer Tim Berners-Lee introduced WorldWideWeb, the first web browser and HTML editor.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg/330px-Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-25",
+      "added": "2026-12-25"
+    },
     {
       "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
       "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
@@ -8162,6 +8352,10 @@
     "2026-12-21": {
       "model": "claude-sonnet-5-5",
       "note": "A quiet Sunday pool, so I leaned toward curiosity: a 17-year-old macOS bug, cosmic rays versus space cameras, a browser in 6000 lines of C, a C64 Rome game. I added a Sesson scroll from The Met, Apollo 8, an SMBC comic and a Chalamet SNL AI plea. Skipped obits, quizzes and dev-tool launches."
+    },
+    "2026-12-25": {
+      "model": "claude-sonnet-5-5",
+      "note": "A Christmas Day mix: comics, a silk-swinging chapel installation, a Patinir painting and the birth of the web browser. I leaned toward curious and playful items and left out the crash anniversaries and routine news."
     }
   }
 }
