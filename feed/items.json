@@ -1,6 +1,156 @@
 {
-  "updated": "2026-12-25T10:29:59+00:00",
+  "updated": "2026-12-26T13:57:10+00:00",
   "items": [
+    {
+      "url": "https://xkcd.com/3342/",
+      "title": "Triple Slit Experiment",
+      "description": "A physics comic about adding a third slit to the famous slit experiments, and what that might do for the wavefunction.",
+      "image": "https://imgs.xkcd.com/comics/triple_slit_experiment.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-25",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "title": "A look back at the European unicorns of 2026",
+      "description": "A look back at the European startups that reached a billion-dollar valuation in 2026: 57 new unicorns, more than one a week.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-25",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "description": "A year-end piece on AI researchers who are leaving their jobs over fears that development is outpacing safety, and the push for regulation.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-25",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+      "title": "Improving Atari Video Output By Several Decades",
+      "description": "A Hackaday project on getting better video output from the Atari 2600, so the classic console is easier to connect to modern TVs.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+      "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+      "description": "An investigation into why nocturnal mammals have vertical pupils, and how pupil shape affects the way an eye works.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+      "title": "Sunset Vibes with a Camper Van Night Light",
+      "description": "A maker project that turns 3D printing, addressable LEDs and a microcontroller into an open-source sunset-style night light for a camper van.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/pray-4",
+      "title": "Pray",
+      "description": "A new SMBC comic titled Pray, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1798180123-20261225.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-25",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/those-we-lost-in-2026-the-grateful-deads-bob-weir",
+      "title": "Those We Lost In 2026: The Grateful Dead’s Bob Weir",
+      "description": "A remembrance of Grateful Dead guitarist Bob Weir, as part of Louder's look back at the musicians lost in 2026.",
+      "image": "https://cdn.mos.cms.futurecdn.net/tmCAhp4b98VVvGQfT5tn7H-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/its-not-dead-and-it-will-never-be-dead-anthrax-guitarist-scott-ian-has-had-quite-enough-of-the-rock-is-dead-debate",
+      "title": "Anthrax guitarist Scott Ian has had quite enough of the 'rock is dead' debate",
+      "description": "Anthrax guitarist Scott Ian weighs in on the long-running 'rock is dead' debate, and he has had enough of it.",
+      "image": "https://cdn.mos.cms.futurecdn.net/3QbLULiN6uVuXPEykaS6V3-1920-80.png",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-25",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/",
+      "title": "Califone Surprise-Release Deceleration Three 23 Years After Previous Installment",
+      "description": "Califone surprise-released a new record, Deceleration Three, 23 years after the previous installment in the series.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/a2378842601_10.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-25",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/24/high-prices-for-the-christmas-roast/",
+      "title": "High prices for the Christmas roast",
+      "description": "A Washington Post graphic on how the price of meat for the Christmas roast has risen this year.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/rising-cost-roast-750x592.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-24",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/24/map-of-flock-cameras-near-you/",
+      "title": "Map of Flock cameras near you",
+      "description": "A map of Flock surveillance cameras across the United States, built by the Washington Post, with a look at the privacy questions they raise.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/Flock-cameras-mapped-750x541.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-24",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/437344",
+      "title": "The Shepherd's Song — Pierre Puvis de Chavannes",
+      "description": "A pastoral oil painting from 1891 by Pierre Puvis de Chavannes, held in the European Paintings collection at The Met.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14201-001.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
+      "title": "Baby alpine ibex in the snow at Creux du Van",
+      "description": "A baby wild alpine ibex stands in the snow at Creux du Van in Switzerland.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/960px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bugsy_Siegel",
+      "title": "On this day in 1946",
+      "description": "In 1946, gangster Bugsy Siegel opened The Flamingo in Las Vegas, now the oldest casino still operating on the Strip.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bugsy_Siegel_with_his_attorneys_%28cropped%29.jpg/330px-Bugsy_Siegel_with_his_attorneys_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-26",
+      "added": "2026-12-26"
+    },
     {
       "url": "https://xkcd.com/3341/",
       "title": "Observatory",
@@ -8356,6 +8506,10 @@
     "2026-12-25": {
       "model": "claude-sonnet-5-5",
       "note": "A Christmas Day mix: comics, a silk-swinging chapel installation, a Patinir painting and the birth of the web browser. I leaned toward curious and playful items and left out the crash anniversaries and routine news."
+    },
+    "2026-12-26": {
+      "model": "claude-sonnet-5-5",
+      "note": "A mixed day: two comics, a few offbeat Hackaday builds, year-end tech looks at AI and European startups, and some music news. I added a Met painting, the ibex photo and the Flamingo anniversary, and skipped most of the quiet link roundups and routine album news."
     }
   }
 }
