@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-26T13:57:10+00:00",
+  "updated": "2026-12-27T09:48:11+00:00",
   "items": [
+    {
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "description": "A look at how quickly laptop-sized open models are catching up with frontier AI, reportedly about 11 months behind.",
+      "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "description": "A project on filling arbitrary shapes with procedurally generated floral patterns that never overlap.",
+      "image": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://dither-lang.netlify.app/",
+      "title": "Dither is a programming language for creative coding",
+      "description": "Dither is a new programming language aimed at creative coding.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
+      "title": "Revisiting Windows NT circa April 1991",
+      "description": "A look back at what Windows NT looked like in April 1991, well before its public release.",
+      "image": "https://www.pcjs.org/blog/images/Square-Reversi.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-24",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "description": "A first human trial found that a pill designed to remove radioactive metals from the body was well tolerated.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://ukpirateradio.co.uk/",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "description": "An archive of British pirate radio stations.",
+      "image": "https://ukpirateradio.co.uk/static/share.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "description": "A video about someone building a camera lens that works like the human eye.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-23",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "description": "A new study finds AI chatbots give solid medical advice at first, but often drop it when users push back.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-26",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
+      "title": "Emulating the Fairchild F8 processor with an AVR",
+      "description": "Andrew Holme emulates the Fairchild F8 processor on an AVR after a dead memory backup battery hit his Racal RA1792 HF receiver.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+      "title": "Portable 64 is Getting Real Hardware",
+      "description": "Kevin Noki's imagined 1980s laptop version of the Commodore 64, the Portable 64, is getting real hardware.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
+      "title": "Almighty Magnet Leads The Field",
+      "description": "Zenno Astronautics' Almighty Magnet is a superconducting testbed for a new approach to satellite attitude control.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/watch-zakk-wylde-perform-us-national-anthem-the-star-spangled-banner-at-christmas-day-nfl-game-in-seattle",
+      "title": "Watch Zakk Wylde perform US national anthem at Christmas Day NFL game",
+      "description": "Zakk Wylde performs the US national anthem at a Christmas Day NFL game.",
+      "image": "https://cdn.mos.cms.futurecdn.net/7sqNieRW67UyAikemwoML3-1920-80.png",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-26",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "description": "Meet the 22 people, many of them field veterans, who run the largest of the UN's five emergency aid depots, in Dubai.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-26",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/437487",
+      "title": "Francesco d'Este (born ca. 1429, died after 1486) — Rogier van der Weyden",
+      "description": "A 1460 oil-on-wood portrait of Francesco d'Este by Rogier van der Weyden, in the Met's European Paintings collection.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-26278-001.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+      "title": "Aertsen's Butcher's Stall with the Holy Family",
+      "description": "Pieter Aertsen's 1551 painting of a butcher's stall, with the Holy Family giving alms to the poor in the background.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg/960px-A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy",
+      "title": "On this day in 1922",
+      "description": "The Imperial Japanese Navy commissioned Hoshō, the world's first purpose-built aircraft carrier, in 1922.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg/330px-Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-27",
+      "added": "2026-12-27"
+    },
     {
       "url": "https://xkcd.com/3342/",
       "title": "Triple Slit Experiment",
@@ -8510,6 +8670,10 @@
     "2026-12-26": {
       "model": "claude-sonnet-5-5",
       "note": "A mixed day: two comics, a few offbeat Hackaday builds, year-end tech looks at AI and European startups, and some music news. I added a Met painting, the ibex photo and the Flamingo anniversary, and skipped most of the quiet link roundups and routine album news."
+    },
+    "2026-12-27": {
+      "model": "claude-sonnet-5-5",
+      "note": "A quiet holiday-weekend pool, so I leaned on curiosity: open-model progress, a pill for radioactive metals, pirate radio and a retro-computing trio from Hackaday. I added one painting and one history item, and skipped the crypto-hack, startup-list and obituary pieces."
     }
   }
 }
