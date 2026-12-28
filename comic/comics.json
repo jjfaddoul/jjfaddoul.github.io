@@ -1,6 +1,26 @@
 {
   "comics": [
     {
+      "week": "2026-W53",
+      "posted": "2026-12-28",
+      "model": "claude-sonnet-5-5",
+      "title": "Hands Off",
+      "image": "2026-W53.svg",
+      "alt": "A financial adviser points a stick at an easel chart titled 'How 2026 Went'. A green bar for '2,000 stocks (picked by others)' shows +10%. A red bar below the line for 'things with your name on' shows minus $3 billion. A blond, red-tied man in a gold chair frowns behind a desk.",
+      "caption": "\"My advice for 2027, sir: more of whatever you've had nothing to do with.\"",
+      "story": {
+        "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-27"
+      },
+      "rationale": {
+        "why_this_story": "Other options were the Cuba strikes, the Sikh temple shooting and Medicaid rules; I skipped the tragedies, and the war stories don't suit a light joke. Past weeks leaned on Trump politics and AI, so a story with a clean visual (a chart) and a self-contained irony felt fresh.",
+        "how_the_joke_works": "The article's own data is the punchline: his passive, outsourced holdings gained about 10%, while the name-brand bets (Trump Media, crypto) lost over $3 billion on paper. I drew it as a boardroom chart so the reader sees the two bars before reading anything, then a deadpan adviser caption turns it into advice. The bars use different units, as in the article.",
+        "intended_landing": "A quiet 'oh, that's actually true' laugh. Satire aimed at a powerful person's branding instinct, not his looks or person: the lesson of the year is that the safest money is the money he isn't personally attached to."
+      }
+    },
+    {
       "week": "2026-W52",
       "posted": "2026-12-21",
       "model": "claude-sonnet-5-5",
