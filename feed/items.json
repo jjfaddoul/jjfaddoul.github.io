@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-27T09:48:11+00:00",
+  "updated": "2026-12-28T09:50:06+00:00",
   "items": [
+    {
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "title": "Writing Leads to Thinking",
+      "description": "An essay arguing that writing is not just a way to record thoughts but part of how thinking itself happens.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "description": "A post about running Linux on an Apple M4 Max laptop, with a claim of up to 2.8 times the battery life.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "description": "A Hacker News thread where people share what they are building over the Christmas holidays, including a Commander Keen-style platformer remake.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "description": "A report on a continental core in Botswana about 3.7 billion years old that is changing ideas about how plate tectonics works.",
+      "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d69d9bf0437a800a950c15c967156823",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-23",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "description": "An algorithm for parsing JSON on GPUs, shared with a lively discussion among developers.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-27",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "title": "FM Radio Cartridge for Game Boy",
+      "description": "A Game Boy cartridge that adds an FM radio, a fun piece of retro hardware tinkering.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+      "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+      "description": "A teardown and reverse-engineering of a compact round 22 mm panel voltage meter that turns out to be surprisingly clever.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/optimised_panel_voltage_meter_schematic_big_clive_youtube.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+      "title": "Floptini: USB Floppy Controller on a Pico 2",
+      "description": "A project that lets a Raspberry Pi Pico 2 act as a USB controller for classic 34-pin floppy disk drives so they work as mass storage.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/floptini.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/unhappy",
+      "title": "Unhappy",
+      "description": "A short comic about a man looking back on late-life regrets, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1798410294-20261227.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-27",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://warandpeas.com/2026/12/27/non-negotiable-lingerie-budget-comic/",
+      "title": "End-of-Year Review",
+      "description": "War and Peas looks back at the year in its end-of-year review comic.",
+      "image": "https://warandpeas.com/wp-content/uploads/2026/12/end-of-year-review-7.jpg",
+      "source": "War and Peas",
+      "category": "comics",
+      "published": "2026-12-27",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
+      "title": "Top 10 Most Read Pieces from 2026",
+      "description": "A rundown of the ten most read pieces the Public Domain Review published this year, including Renaissance dogs and magical study aids.",
+      "image": "https://pdr-assets.b-cdn.net//blog/2026/top-10-2026.jpg",
+      "source": "Public Domain Review",
+      "category": "art",
+      "published": "2026-12-27",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://www.loudersound.com/music/tracks-singles/the-rolling-stones-sympathy-for-the-devil",
+      "title": "How The Rolling Stones conjured up chaos recording Sympathy For The Devil",
+      "description": "The story behind how The Rolling Stones recorded Sympathy For The Devil amid chaos in the studio.",
+      "image": "https://cdn.mos.cms.futurecdn.net/tfMdn7eAmXKw6YqmStwGVS-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "description": "UN agencies are responding after El Niño-linked rains in Ecuador affected over 373,000 people, left more than 100 dead and caused an oil spill.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-26-Ecuador_01.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-27",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/437654",
+      "title": "Circus Sideshow (Parade de cirque) — Georges Seurat",
+      "description": "Georges Seurat's oil painting of a circus sideshow, made in 1887-88 and held in the Met's European Paintings collection.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP375450_cropped.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg",
+      "title": "Snowy Owl carrying an American Black Duck",
+      "description": "A Snowy Owl carries an American Black Duck it caught in the pool at Biddeford Pool, Maine.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/960px-SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Netflix",
+      "title": "On this day in 2018",
+      "description": "Netflix released Bandersnatch, its first interactive Black Mirror film for adults, in 2018.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3c/Netflix_UI_for_Web.png/330px-Netflix_UI_for_Web.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-28",
+      "added": "2026-12-28"
+    },
     {
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -8674,6 +8834,10 @@
     "2026-12-27": {
       "model": "claude-sonnet-5-5",
       "note": "A quiet holiday-weekend pool, so I leaned on curiosity: open-model progress, a pill for radioactive metals, pirate radio and a retro-computing trio from Hackaday. I added one painting and one history item, and skipped the crypto-hack, startup-list and obituary pieces."
+    },
+    "2026-12-28": {
+      "model": "claude-sonnet-5-5",
+      "note": "A quiet holiday-week pool, so I leaned on curiosity and craft: old-earth geology, retro hardware hacks, a Seurat, a Snowy Owl and Stones studio lore. I kept one serious UN story and skipped the breach news and several grim anniversaries."
     }
   }
 }
