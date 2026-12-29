@@ -1,6 +1,186 @@
 {
-  "updated": "2026-12-28T09:50:06+00:00",
+  "updated": "2026-12-29T08:36:51+00:00",
   "items": [
+    {
+      "url": "https://github.com/fournarin/claymation",
+      "title": "Claymation with Three.js",
+      "description": "A Hacker News favourite about creating a claymation look with Three.js.",
+      "image": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "title": "What will enter the public domain in 2027?",
+      "description": "A look at which works will enter the public domain in 2027.",
+      "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://yespress.io/netbsd",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "description": "A piece on NetBSD, the operating system that refuses to retire.",
+      "image": "https://yespress.io/api/og/netbsd.png?v=mxxwkcp7",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-27",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "description": "The story of recovering the original source code of the Morris Worm after 38 years.",
+      "image": "http://static1.squarespace.com/static/5a01100f692ebe0459a1859f/5a01202be2c48324aeddc117/6b2ffabc29f7a7102129a8d5/1798488052596/simulation-1in7-vs-0in7.gif?format=1500w",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://xkcd.com/3343/",
+      "title": "Leap Seconds",
+      "description": "An xkcd strip about leap seconds and a rather drastic plan to fix the clocks.",
+      "image": "https://imgs.xkcd.com/comics/leap_seconds.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "title": "Scientists turned fish cells into lasers",
+      "description": "Scientists have built lasers out of fish cells, in a quirky bit of biophysics.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "title": "Why zombie-ant corpses linger longer",
+      "description": "Researchers explain why the bodies of zombie-ant victims hang around for months longer than other infected arthropod remains.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "description": "Pigeons wearing motion-capture gear reveal how awareness of predators spreads through the flock by gaze.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+      "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+      "description": "A hardware build showing how a simple opto-interrupter can measure displacements as small as 20 nanometers.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-29",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/lean-in",
+      "title": "Lean In",
+      "description": "An SMBC comic poking fun at tech platitudes, with a bonus panel for readers who click through.",
+      "image": "https://www.smbc-comics.com/comics/1798459459-20261228.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "http://existentialcomics.com/comic/687",
+      "title": "Sophism for Sale",
+      "description": "An Existential Comics strip about sophists selling their services.",
+      "image": "https://static.existentialcomics.com/comics/SophismforSale.png",
+      "source": "Existential Comics",
+      "category": "comics",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://warandpeas.com/2026/12/28/war-and-peas-wrapped-2026/",
+      "title": "War and Peas Wrapped 2026",
+      "description": "The War and Peas year-in-review comic for 2026, a playful take on the usual year-end reviews.",
+      "image": "https://warandpeas.com/wp-content/uploads/2026/12/PXL_20261215_142748864.jpg",
+      "source": "War and Peas",
+      "category": "comics",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://www.loudersound.com/music/tracks-singles/king-crimson-previously-unheard-version-the-court-of-the-crimson-king",
+      "title": "King Crimson release previously unheard version of The Court Of The Crimson King",
+      "description": "King Crimson have released a previously unheard version of The Court Of The Crimson King.",
+      "image": "https://cdn.mos.cms.futurecdn.net/2DVezQ2bHnwUsGjzb8a5fg-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2026-12-29",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://stereogum.com/2655312/bing-crosby-breaks-billboard-record-with-69-year-gap-between-1-albums/news/",
+      "title": "Bing Crosby Breaks Billboard Record With 69-Year Gap Between #1 Albums",
+      "description": "Bing Crosby has set a Billboard record with a 69-year gap between two number one albums.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Bing-Crosby.jpg?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/28/wikipedia-reimagined-as-a-dark-fantasy-library-you-can-walk-through/",
+      "title": "Wikipedia reimagined as a dark fantasy library you can walk through",
+      "description": "Wikilib turns Wikipedia into a game-like dark fantasy library that you can walk through.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/Wikipedia-as-library-750x486.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-28",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/437869",
+      "title": "Juan de Pareja (ca. 1608–1670) — Velázquez (Diego Rodríguez de Silva y Velázquez)",
+      "description": "A 1650 oil portrait of Juan de Pareja by Velazquez, from the European Paintings collection.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14286-001.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-29",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg",
+      "title": "Pallenis maritima flower and leaves",
+      "description": "A flower and leaves of Pallenis maritima, shown in the Wikimedia Picture of the Day.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/960px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-29",
+      "added": "2026-12-29"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "title": "On this day in 1959",
+      "description": "In 1959 physicist Richard Feynman gave a speech at Caltech anticipating the field of nanotechnology.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Richard_Feynman_Nobel.jpg/330px-Richard_Feynman_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-29",
+      "added": "2026-12-29"
+    },
     {
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "title": "Writing Leads to Thinking",
@@ -8838,6 +9018,10 @@
     "2026-12-28": {
       "model": "claude-sonnet-5-5",
       "note": "A quiet holiday-week pool, so I leaned on curiosity and craft: old-earth geology, retro hardware hacks, a Seurat, a Snowy Owl and Stones studio lore. I kept one serious UN story and skipped the breach news and several grim anniversaries."
+    },
+    "2026-12-29": {
+      "model": "claude-sonnet-5-5",
+      "note": "Today I leaned toward the playful and curious: three comics, strange science (fish-cell lasers, motion-captured pigeons, zombie ants), a few nerdy hardware and software stories, and one Velazquez portrait. I skipped the grim news, ads and the contest promo."
     }
   }
 }
