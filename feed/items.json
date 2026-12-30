@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-29T08:36:51+00:00",
+  "updated": "2026-12-30T09:09:50+00:00",
   "items": [
+    {
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "description": "A discussion of a security bug in glibc that went unnoticed for 26 years and could let someone gain root access without a password.",
+      "image": "https://wakefield.co/og/research-glibc-lpe.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "Beating Neural Nets with Code",
+      "description": "A Hacker News post about beating neural networks using plain hand-written code instead.",
+      "image": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://380kv.eu/",
+      "title": "Europe's Electricity, Live",
+      "description": "A live view of Europe's electricity, shared on Hacker News and popular with readers.",
+      "image": "https://380kv.eu/og.png?v=63510d42",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "description": "A story about the Japanese engineer behind the QR code and how playing Go with his father inspired the design.",
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/28/20261228p2a00m0na008000p/0c10.jpg?1",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "description": "Around 1,700 rave tapes recorded between 1988 and 1995 have been uploaded to the Internet Archive for anyone to browse.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+      "title": "The Usefulness of Useless Knowledge",
+      "description": "A Hacker News post on the usefulness of useless knowledge, about why curiosity-driven learning pays off.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-28",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "description": "XPeng's CEO told TechCrunch he expects its humanoid robot business to out-earn its car business within three to four years.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "description": "Researchers protected eggs from a 13-meter drop using a sponge soaked in hydrogel; five out of six survived intact, yolk included.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
+      "title": "Read Hackaday on RetroCampus BBS",
+      "description": "Hackaday is now listed as an international news option on the RetroCampus BBS, a retro-flavored throwback to dial-up days.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
+      "title": "Analog Robot Tracks, Gathers Light",
+      "description": "A Hackaday project: a simple analog robot that follows and gathers light, with no microcontroller programming required.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+      "title": "40c3: Key Knowledge in Lockpicking",
+      "description": "A write-up of a 40c3 talk giving a three-stop tour of the current state of the art in lockpicking.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/words-words-words",
+      "title": "Words Words Words",
+      "description": "A comic from SMBC called Words Words Words, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1798517856-20261229.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "description": "The UN Secretary-General told the Security Council that law must prevail over force, in an emergency debate on a US missile attack on Cuba.",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-02.jpg/image560x340cropped.jpg",
+      "source": "UN News",
+      "category": "humanitarian",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/29/hotel-of-babel-a-generative-riff-on-the-borges-short-story/",
+      "title": "Hotel of Babel, a generative riff on the Borges short story",
+      "description": "A generative riff on Borges's short story about a library holding every possible book, reimagined here as a hotel.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/Hotel-of-Babel-750x435.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-29",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/437926",
+      "title": "Mezzetin — Antoine Watteau",
+      "description": "A painting by Antoine Watteau of the stage character Mezzetin, made around 1718 to 1720 in oil on canvas.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP170811.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-30",
+      "added": "2026-12-30"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg",
+      "title": "Hoar frost on a foggy morning at Olarizu Park",
+      "description": "Hoar frost covers the trees on a foggy morning at Olarizu Park in Vitoria-Gasteiz, in Spain's Basque Country.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/960px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-30",
+      "added": "2026-12-30"
+    },
     {
       "url": "https://github.com/fournarin/claymation",
       "title": "Claymation with Three.js",
@@ -9022,6 +9182,10 @@
     "2026-12-29": {
       "model": "claude-sonnet-5-5",
       "note": "Today I leaned toward the playful and curious: three comics, strange science (fish-cell lasers, motion-captured pigeons, zombie ants), a few nerdy hardware and software stories, and one Velazquez portrait. I skipped the grim news, ads and the contest promo."
+    },
+    "2026-12-30": {
+      "model": "claude-sonnet-5-5",
+      "note": "A quiet holiday-week pool. I went for curiosity and craft: a 26-year-old glibc bug, 1,700 rave tapes, a hydrogel egg drop, lockpicking and a Borges-inspired hotel, plus a Watteau and a frosty photo. I skipped job posts, event calls and most grim anniversaries."
     }
   }
 }
