@@ -1,6 +1,176 @@
 {
-  "updated": "2026-12-30T09:09:50+00:00",
+  "updated": "2026-12-31T07:09:03+00:00",
   "items": [
+    {
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "description": "An intuitive, visual guide to how large language models work.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://chuck.is/usb-c/",
+      "title": "Down the USB-C rabbit hole",
+      "description": "A deep dive into the details of USB-C, the connector that is on almost everything.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "title": "Running Windows NT on a PlayStation 2",
+      "description": "Someone got Windows NT running on a PlayStation 2, a fun retro hardware hack.",
+      "image": "https://rgsilva.com/blog/ps2-nt/cover.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "title": "RSS is the modern web at a more sensible pace",
+      "description": "An essay arguing that RSS lets you follow the web at a saner, more sensible pace.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://xkcd.com/3344/",
+      "title": "Full Control",
+      "description": "An xkcd about a statistical result that comes out exactly zero, and what that means for the field of statistics.",
+      "image": "https://imgs.xkcd.com/comics/full_control.png",
+      "source": "XKCD",
+      "category": "comics",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "description": "TechCrunch rounds up the most damaging hacks, breaches and cyberattacks of 2026.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "description": "Geothermal power made big strides this year, which sets it up for a bigger 2027 on the grid.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "description": "Ars Technica looks at whether drummers really face a higher risk of dying, tied to the Spinal Tap joke about spontaneous combustion.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+      "description": "Tech Tangents unboxes and boots a never-used 1983 DOT personal computer from Computer Devices, Inc, a nearly unknown machine.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "description": "A Tetris game built entirely in hardwired digital logic on an FPGA, with no CPU at all, like the original Pong.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/emotion-5",
+      "title": "Emotion",
+      "description": "An SMBC comic about emotion, with a bonus panel for those who click through.",
+      "image": "https://www.smbc-comics.com/comics/1798600615-20261230.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://stereogum.com/2675237/ty-segall-meets-dr-demento/news/",
+      "title": "Ty Segall Meets Dr. Demento",
+      "description": "Stereogum news about Ty Segall meeting Dr. Demento.",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/tysegall2.png?w=564",
+      "source": "Stereogum",
+      "category": "music",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://dailynous.com/2026/12/30/philosophers-against-malaria-2026-competition-results/",
+      "title": "Philosophers Against Malaria 2026: Competition Results",
+      "description": "The results are in for the fundraising contest among philosophy departments to fight malaria.",
+      "image": "https://dailynous.com/wp-content/uploads/2024/12/philosophers-against-malaria-4-1024x746.png",
+      "source": "Daily Nous",
+      "category": "philosophy",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://flowingdata.com/2026/12/30/reuters-sticker-collection-2026/",
+      "title": "Reuters sticker collection, 2026",
+      "description": "Reuters Graphics wrapped up its 2026 with a sticker collection metaphor.",
+      "image": "https://flowingdata.com/wp-content/uploads/2026/12/Reuters-sticker-collection-2026-e1798651209870-750x773.png",
+      "source": "FlowingData",
+      "category": "visual",
+      "published": "2026-12-30",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/438817",
+      "title": "The Dance Class — Edgar Degas",
+      "description": "Edgar Degas's 1874 oil painting of a ballet class, from the European Paintings collection at The Met.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20101-001.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2026-12-31",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
+      "title": "Snowflake under the microscope",
+      "description": "A snowflake photographed with a microscope and focus stacking, showing its fine structure.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2026-12-31",
+      "added": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Roberto_Clemente",
+      "title": "On this day in 1972",
+      "description": "Roberto Clemente, the Puerto Rican baseball player, died in a plane crash on his way to deliver aid after the Nicaragua earthquake.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Roberto_Clemente.jpg/330px-Roberto_Clemente.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2026-12-31",
+      "added": "2026-12-31"
+    },
     {
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "title": "A 26-year-old glibc bug that gives you root without a password",
@@ -9186,6 +9356,10 @@
     "2026-12-30": {
       "model": "claude-sonnet-5-5",
       "note": "A quiet holiday-week pool. I went for curiosity and craft: a 26-year-old glibc bug, 1,700 rave tapes, a hydrogel egg drop, lockpicking and a Borges-inspired hotel, plus a Watteau and a frosty photo. I skipped job posts, event calls and most grim anniversaries."
+    },
+    "2026-12-31": {
+      "model": "claude-sonnet-5-5",
+      "note": "I went for the curious and well-made: retro hardware hacks, a visual guide to LLMs, two comics, a snowflake and a Degas. I skipped adverts, event lists and thin music teasers, and kept the news light."
     }
   }
 }
