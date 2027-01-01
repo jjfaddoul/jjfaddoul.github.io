@@ -1,6 +1,176 @@
 {
-  "updated": "2026-12-31T07:09:03+00:00",
+  "updated": "2027-01-01T09:58:26+00:00",
   "items": [
+    {
+      "url": "https://thelastshelf.org/",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "description": "A project aimed at decentralizing Anna's Archive, shared on Hacker News.",
+      "image": "https://thelastshelf.org/social.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "description": "Another jaguar has been spotted in Arizona, giving fresh hope for the species in the United States.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-30",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "description": "Research on squid suggests they took a different evolutionary route to building a complex nervous system.",
+      "image": null,
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "title": "Bliss lies on the other side of boredom",
+      "description": "An essay arguing that bliss can be found on the far side of boredom.",
+      "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "title": "The Joy of Kintsugi",
+      "description": "A piece on kintsugi, the craft of repairing broken things in a way that celebrates the mending.",
+      "image": "https://www.autodidacts.io/content/images/2026/11/kintsugi.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2027-01-01",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "description": "Brain scans suggest children with ADHD fall into two opposite neurological profiles.",
+      "image": "https://www.sciencealert.com/images/2026/12/ADHDBrain-1200x675.png",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/RoanBrand/espix",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "description": "A small Unix-like operating system built to run on the ESP32 microcontroller.",
+      "image": "https://opengraph.githubassets.com/cd08f4b176a6fe773b5659ae6295a077b343fcd7a23a5c2b0c468e4040d73e2b/RoanBrand/espix",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://historyproblems.com/about",
+      "title": "Open Problems in History",
+      "description": "A shared list of open problems in history, collected at historyproblems.com.",
+      "image": "https://historyproblems.com/og/index.jpg",
+      "source": "Hacker News",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "title": "AI is coming up with math that even experts find strange",
+      "description": "TechCrunch looks at AI producing a strange new kind of math that even experts find unusual.",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "source": "TechCrunch",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "description": "Breads once thought to be a fungus in Amazonian soil turn out to have been prepared and stored by people.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
+      "source": "Ars Technica",
+      "category": "tech",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "title": "DIY E-Paper Clamshell Typer",
+      "description": "A maker's tiny typer with an e-paper display, an ESP32-S3, a 40-key mechanical keyboard and a 3D printed clamshell case.",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/e-inktyper-feature_fe7566.png?w=800",
+      "source": "Hackaday",
+      "category": "tech",
+      "published": "2027-01-01",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://www.smbc-comics.com/comic/hero",
+      "title": "Hero",
+      "description": "A new SMBC comic, titled Hero, with a bonus panel on the site.",
+      "image": "https://www.smbc-comics.com/comics/1798678899-20261231.webp",
+      "source": "SMBC",
+      "category": "comics",
+      "published": "2026-12-31",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027",
+      "title": "Happy Public Domain Day 2027!",
+      "description": "The Public Domain Review marks Public Domain Day 2027, when a new batch of works becomes free to share and reuse.",
+      "image": "https://pdr-assets.b-cdn.net//blog/2027/public-domain-in-2027.jpg",
+      "source": "Public Domain Review",
+      "category": "art",
+      "published": "2027-01-01",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/iowa-wild-bat-biting-bobbleheads-ozzy-osbourne-night",
+      "title": "Ice hockey team to give away bat-biting bobbleheads on Ozzy Osbourne Night",
+      "description": "An ice hockey team plans a night honoring Ozzy Osbourne, complete with bat-biting bobbleheads for fans.",
+      "image": "https://cdn.mos.cms.futurecdn.net/L3LtV6US7xVFsECBoeFbWi-1920-80.jpg",
+      "source": "Louder",
+      "category": "music",
+      "published": "2027-01-01",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/439933",
+      "title": "Lute Player — Valentin de Boulogne",
+      "description": "A painting of a lute player by Valentin de Boulogne, made around 1625 to 1626 in oil on canvas.",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP168811.jpg",
+      "source": "The Met",
+      "category": "art",
+      "published": "2027-01-01",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg",
+      "title": "Stormy surf and foam at Porto Covo, Portugal",
+      "description": "Waves crash and foam in a stormy sea at Porto Covo, Portugal.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "Wikimedia Picture of the Day",
+      "category": "visual",
+      "published": "2027-01-01",
+      "added": "2027-01-01"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Children's_Wisconsin",
+      "title": "On this day in 2005",
+      "description": "Jeanna Giese, the first known rabies survivor who had not been vaccinated, left the hospital on this day in 2005.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cf/Children%27s_Wisconsin_logo.svg/330px-Children%27s_Wisconsin_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia On this day",
+      "category": "nerdy",
+      "published": "2027-01-01",
+      "added": "2027-01-01"
+    },
     {
       "url": "https://www.jonathanlhuang.com/llms/",
       "title": "How LLMs work, an intuitive and visual guide",
@@ -9360,6 +9530,10 @@
     "2026-12-31": {
       "model": "claude-sonnet-5-5",
       "note": "I went for the curious and well-made: retro hardware hacks, a visual guide to LLMs, two comics, a snowflake and a Degas. I skipped adverts, event lists and thin music teasers, and kept the news light."
+    },
+    "2027-01-01": {
+      "model": "claude-sonnet-5-5",
+      "note": "A New Year's Day pool, so I leaned toward curiosity over headlines: squid brains, a rabies survivor, strange AI math, fungus-that-wasn't-fungus bread, kintsugi and a mechanical e-ink typer. I skipped the grim news, ads and contest posts."
     }
   }
 }
